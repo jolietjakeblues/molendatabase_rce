@@ -48,6 +48,9 @@
     <label class="f">Formele zone (plan)
       <select id="f-zone"><option value="">Alle</option><option value="Ja">Ja</option><option value="Nee">Nee</option></select>
     </label>
+    <label class="f">Provinciale biotoop
+      <select id="f-pzh"><option value="">Alle</option><option value="Ja">Ja</option><option value="Nee">Nee</option></select>
+    </label>
     <label class="f">Normtoets (hoogte)
       <select id="f-norm"><option value="">Alle</option><option>Voldoet</option><option>Afhankelijk van wiekhoogte</option><option>Overschrijding</option><option>Niet getoetst</option></select>
     </label>
@@ -129,6 +132,11 @@
   </section>
 
   <section class="uitleg">
+    <h2>Provinciale molenbiotoop</h2>
+    <p>De provincie Zuid-Holland heeft in haar Atlas Cultuurhistorie (Cultuurhistorische Hoofdstructuur) per traditionele windmolen een <strong>molenbiotoop</strong> vastgelegd: een cirkel van 400 m rond de molen, met een waardering (<em>zeer hoge waarde</em> of <em>hoge waarde</em>) en waar beschikbaar een biotooprapport. Dat is een andere bron dan de zone uit het gemeentelijke bestemmingsplan hierboven. De biotopen zijn aan de molens gekoppeld op ligging (middelpunt binnen 30 m van de molen) en anders op rijksmonumentnummer; waar de provincie een ander nummer noemt of het middelpunt verder van de molen ligt, staat dat erbij. Selecteer een molen om de cirkel op de kaart te zien (paarse streepjeslijn). Bron: <a href="https://apps.vertigisstudio.com/web/?app=9f054461f565485086e16b91240c01e3" target="_blank" rel="noopener">Atlas Cultuurhistorie, provincie Zuid-Holland</a>.</p>
+  </section>
+
+  <section class="uitleg">
     <h2>Normtoets: hoogte volgens het plan</h2>
     <p>Voor molens met een zone en een herkende norm is getoetst of gebouwen en bomen in de zone aan de hoogteregel voldoen: binnen de straal (meestal 100 m) niet hoger dan de onderste punt van de wiek, daarbuiten tot 400 m maximaal die hoogte plus de afstand × 1/30, 1/50 of 1/100. Hoogtes komen uit de AHN, gebouwen uit de BAG. <strong>De onderste wiekpunt is een aanname per type molen</strong> (grondzeiler 2,5 m, beltmolen 5,5 m, stellingmolen 8 m), daarom wordt met een strenge, midden- en ruime waarde getoetst en staat de uitkomst als <em>Voldoet</em>, <em>Afhankelijk van wiekhoogte</em> of <em>Overschrijding</em>. De norm geldt voor het oprichten van bouwwerken: bestaande gebouwen mogen er vaak overheen, dus een overschrijding is geen overtreding. Bij elke molen staat hoeveel overschrijdende gebouwen na de plandatum zijn gebouwd. Rode omlijning op de kaart: gebouwen boven de norm.</p>
   </section>
@@ -146,7 +154,7 @@
 </main>
 
 <footer class="foot"><div class="wrap">
-  <p>Bronnen: Rijksmonumentenregister en thesauri (RCE, linked data) · BAG en bestuurlijke gebieden (Kadaster, PDOK) · AHN (Rijkswaterstaat, PDOK) · kaart: BRT-achtergrondkaart (PDOK). Velden die uit omschrijvingstekst zijn afgeleid, kunnen onvolledig zijn; controleer bij gebruik.</p>
+  <p>Bronnen: Rijksmonumentenregister en thesauri (RCE, linked data) · BAG en bestuurlijke gebieden (Kadaster, PDOK) · AHN (Rijkswaterstaat, PDOK) · provinciale molenbiotopen (provincie Zuid-Holland, Atlas Cultuurhistorie) · kaart: BRT-achtergrondkaart (PDOK). Velden die uit omschrijvingstekst zijn afgeleid, kunnen onvolledig zijn; controleer bij gebruik.</p>
 </div></footer>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" integrity="sha384-NElt3Op+9NBMCYaef5HxeJmU4Xeard/Lku8ek6hoPTvYkQPh3zLIrJP7KiRocsxO" crossorigin="anonymous"></script>

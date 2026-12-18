@@ -29,6 +29,7 @@ ZONES = _laad("zones.json")
 WIND = _laad("wind.json")
 NORM = _laad("norm.json")
 KNMI = _laad("knmi_windroos.json")
+PZH = _laad("pzh_biotoop.json")  # provinciale molenbiotopen (fetch_pzh.py)
 ERF_F = ROOT / "data" / "erf.json"
 ERFD = {r["rijksmonumentnummer"]: r for r in json.loads(ERF_F.read_text(encoding="utf-8"))} if ERF_F.exists() else {}
 BIO_F = ROOT / "data" / "biotoop.json"
@@ -320,6 +321,8 @@ for m in sorted(RAW["molens"], key=lambda m: int(m["rijksmonumentnummer"])):
     zn = ZONES.get(nr, {}) if cat == "Molen" else {}
     wd = WIND.get(nr, {}) if cat == "Molen" else {}
     nt = NORM.get(nr, {}) if cat == "Molen" else {}
+    pz = PZH.get("molens", {}).get(nr, []) if cat == "Molen" else []
+    uniek = lambda k: "; ".join(dict.fromkeys(str(q[k]) for q in pz if q.get(k) not in ("", None)))  # noqa: E731
     if e.get("fout"):
         e = {}
     rd_row = {
@@ -411,6 +414,16 @@ for m in sorted(RAW["molens"], key=lambda m: int(m["rijksmonumentnummer"])):
         "Zone: molenaanduiding in plan": "; ".join(dict.fromkeys(a["naam"] for a in zn.get("molenaanduidingen", []))),
         "Zone: vergelijking met berekende biotoop": zn.get("vergelijking", ""),
         "Zone: omgevingsplan (DSO) geraadpleegd": (f'{zn["dso"]["geraadpleegd"]}: {"; ".join(dict.fromkeys(zn["dso"]["omgevingsplannen"]))}; molenzone gevonden: ' + ("ja" if zn["dso"]["molenzone_gevonden"] else "nee")) if zn.get("dso") else "",
+        "Provinciale molenbiotoop (Zuid-Holland)": (("Ja" if pz else "Nee") if PZH and cat == "Molen" else ""),
+        "Provinciale molenbiotoop: waarde": uniek("waarde"),
+        "Provinciale molenbiotoop: indeling": uniek("indeling"),
+        "Provinciale molenbiotoop: naam bij provincie": uniek("naam"),
+        "Provinciale molenbiotoop: straal (m)": uniek("straal_m"),
+        "Provinciale molenbiotoop: gekoppeld via": uniek("koppeling"),
+        "Provinciale molenbiotoop: rijksmonumentnummer volgens provincie": uniek("pzh_rijksmonumentnummer"),
+        "Provinciale molenbiotoop: afstand middelpunt tot molen (m)": uniek("afstand_m"),
+        "Provinciale molenbiotoop: biotooprapport (URL)": "; ".join(dict.fromkeys(u for q in pz for u in q.get("rapporten", []))),
+        "Herkomst provinciale molenbiotoop": (f'{PZH["bron"]}, opgehaald {PZH["opgehaald"]}' if pz else ""),
         "Normtoets (hoogte volgens bestemmingsplan)": nt.get("uitkomst", ""),
         "Normtoets: toegepaste norm": " | ".join(dict.fromkeys(
             f'binnen {q["straal_a"]} m niet hoger dan de onderste wiekpunt' + (f'; {q["straal_a"]}-{q["tot"]} m: + afstand x {q["helling"]}' if q.get("helling") else "") + ("; ook beplanting" if q.get("beplanting") else "")
@@ -443,6 +456,8 @@ for m in sorted(RAW["molens"], key=lambda m: int(m["rijksmonumentnummer"])):
                "wind": ({k: wd[k] for k in ("periode", "stations", "freq", "energie", "index_energie", "klasse_energie", "index_freq", "klasse_freq", "index_gemiddeld", "klasse_gemiddeld", "overheersend_energie", "bijdrage_energie")} if wd else None),
                "zone": ({k: v for k, v in zn.items() if k not in ("plannen",)} if zn else None),
                "norm": nt or None,
+               "pzh": ([{k: q[k] for k in ("naam", "waarde", "indeling", "straal_m", "lat", "lon", "koppeling", "afstand_m", "pzh_rijksmonumentnummer", "rapporten")} for q in pz]
+                       if PZH and cat == "Molen" else None),
                "naam": rd_row["Naam"], "lat": round(lat, 6), "lon": round(lon, 6), "row": rd_row,
                "afbeeldingen": [{k: v for k, v in i.items() if k != "open_licentie"} for i in IMG.get(nr, []) if i["open_licentie"] and i["thumb"]],
                "biotoop": {"score": b.get("score"), "dominant": b.get("dominant"), "klasse": kl}})
@@ -480,6 +495,8 @@ for z in GEZ:
         feats.append({"type": "Feature", "geometry": mapping(g),
                       "properties": {"naam": z["naam"], "soort": z["soort"], "gemeente": z["gemeente"], "nr": z["nr"]}})
 (SITE / "gezichten.geojson").write_text(json.dumps({"type": "FeatureCollection", "features": feats}), encoding="utf-8")
+print("provinciale molenbiotoop:", sum(r["Provinciale molenbiotoop (Zuid-Holland)"] == "Ja" for r in rows), "ja,",
+      sum(r["Provinciale molenbiotoop (Zuid-Holland)"] == "Nee" for r in rows), "nee")
 print("molens:", len(rows), "| in gezicht:", sum(r["Binnen beschermd stads-/dorpsgezicht (Ja/Nee)"] == "Ja" for r in rows),
       "| gezichten-rijen:", len(gz_rows))
 for c in ("Naam", "Jaar bouw", "Jaar herbouw", "Brand jaar", "Laatste restauratie jaar", "TYPE WINDMOLEN: Standerdmolen, Wipmolen, Spinnenkop, Weidemolen, Paltrok, Achtkante molen, Zeskante molen, Twaalfkante molen, Zestienkante molen, Torenmolen, Ronde stenen molen, Paaltjasker, Boktjasker", "Bouwkenmerken: Hout, Steen", "Eigenaar", "Hiudige Bestemming", "Molenbiotoop: N"):

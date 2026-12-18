@@ -44,6 +44,17 @@ Beperkingen: stations staan 20-30 km van de molen en meten op 10 m; de periode (
 
 Uitkomst: 212 molens hebben een biotoopzone, 21 niet (wel een bestemmingsplan) en 4 zijn onbekend (geen bestemmingsplan in de bron). Bij 15 molens is de zone niet op het molenpunt gevonden maar op 60 of 150 m (staat in *Zone: gevonden op*).
 
+### Provinciale molenbiotoop (Zuid-Holland)
+Naast de zones uit gemeentelijke plannen heeft de provincie Zuid-Holland in de Atlas Cultuurhistorie (Cultuurhistorische Hoofdstructuur, CHS) per traditionele windmolen een molenbiotoop vastgelegd: een cirkel van 400 m met een waardering. `scripts/fetch_pzh.py` haalt die op uit de open kaartdienst `geoservices.zuid-holland.nl/arcgis/rest/services/Cultuur/Cultuurhistorie_Nederzettingen/MapServer` (laag 4 *Molenbiotopen waarden*, laag 0 *Windmolens*; geen sleutel nodig) en schrijft `data/pzh_biotoop.json`. De viewer van de provincie staat op https://apps.vertigisstudio.com/web/?app=9f054461f565485086e16b91240c01e3.
+
+Koppeling: eerst op ligging (middelpunt van de biotoop binnen 30 m van de molen), daarna op rijksmonumentnummer. Ligging gaat voor, omdat het nummer bij de provincie niet altijd klopt met het register: bij de molenviergang Aarlanderveen en de Lijkermolens zijn de nummers onderling verwisseld, en een aantal molens heeft bij de provincie een oud of geen nummer. Uitkomst (2026-12-18): 224 biotopen, 220 van de 237 molens hebben er een (200 op nummer en ligging, 16 alleen op ligging, 4 alleen op nummer), 17 molens hebben er geen. Vier biotopen horen bij molens die niet in onze selectie zitten: De Hoop Doet Leven, Het Vliegend Hert, De Put en Zemelmolen (staan in `niet_gekoppeld`).
+
+Bij de 4 koppelingen op alleen nummer ligt het middelpunt verder van het RCE-punt: De Geregtigheid 30 m, De Hoop 35 m, De Goede Hoop 134 m en de Meerburgermolen 2,7 km. De oorzaak is niet uitgezocht; de afstand staat in de CSV en bij de molen op de site.
+
+CSV-kolommen: *Provinciale molenbiotoop (Zuid-Holland)* (Ja/Nee) en daarachter waarde, indeling (provinciale, gemeentelijke of chs-molen), naam bij de provincie, straal, koppeling, het nummer dat de provincie noemt, afstand van middelpunt tot molen, biotooprapport (pdf op zuid-holland.molenbiotoop.nl) en herkomst. Op de site: filter *Provinciale biotoop*, een blok per molen en de cirkel als paarse streepjeslijn op de kaart.
+
+Beperkingen: de kaartdienst noemt als rechthebbende alleen "PZH" en geen licentie; de gebruiksvoorwaarden zijn niet nagezocht. De laag stamt uit de CHS 2014; of hij gelijkloopt met de molenbiotopen in de huidige Omgevingsverordening is niet gecontroleerd. De overige velden van de provincie (type, functie, bouwjaar) staan in `data/pzh_biotoop.json` maar zijn niet in de dataset overgenomen.
+
 ### Regelteksten (API Ruimtelijke Plannen)
 `scripts/fetch_plantekst.py` haalt met de API Ruimtelijke Plannen (v4, Ruimtelijkeplannen.nl) per zone het artikel met de regels op: de WMS-`identificatie` is het ID van het gebiedsaanduiding-object, dat linkt naar het artikel; onderliggende artikelen worden meegelezen. Uit de tekst worden afstanden, de hoogtehelling en de referentie (onderste punt van de wiek) herkend. Voor 226 zones is een artikel gevonden; bij 191 van de 212 molens met zone is de norm herkend. De regels verschillen per gemeente: binnen 100 m geen bebouwing hoger dan de onderste wiekpunt, en tussen 100 en 400 m een toegestane hoogte van 1/30, 1/50 of 1/100 van de afstand (tot de molen), vaak ook voor beplanting. De site toont de volledige tekst per zone onder *Regels uit het plan*; de CSV heeft *Zone: norm uit plantekst (herkend)* en een uittreksel. Herkenning is tekstmatig en kan een afwijkende formulering missen; de plantekst zelf blijft leidend.
 
@@ -69,7 +80,7 @@ Beperkingen: de API heeft geen filter op type regeling (je krijgt alle regelinge
 3. `scripts/fetch_images.py`: RCE-beeldbank (graph `image`), schrijft `data/rce_images.json`.
 4. `scripts/build_erf.py`: percelen, gebouwen en erf, schrijft `data/erf.json` en `site/data/erf/*.json`.
 5. `scripts/fetch_knmi.py`, `scripts/build_wind.py`: KNMI-windrozen en windgewogen biotoop (`data/knmi_windroos.json`, `data/wind.json`).
-6. `scripts/fetch_plannen.py`, `scripts/fetch_plantekst.py` (sleutel nodig), `scripts/fetch_dso.py` (DSO-sleutel nodig), `scripts/build_zones.py`, `scripts/build_norm.py`: formele zones, hun regels en de normtoets (`data/plannen.json`, `data/plantekst.json`, `data/zones.json`, `site/data/zone/*.json`, `site/data/plantekst.json`, `data/norm.json`, `site/data/norm/*.json`).
+6. `scripts/fetch_plannen.py`, `scripts/fetch_plantekst.py` (sleutel nodig), `scripts/fetch_dso.py` (DSO-sleutel nodig), `scripts/build_zones.py`, `scripts/build_norm.py`, `scripts/fetch_pzh.py`: formele zones, hun regels, de normtoets en de provinciale molenbiotopen (`data/pzh_biotoop.json`, `data/plannen.json`, `data/plantekst.json`, `data/zones.json`, `site/data/zone/*.json`, `site/data/plantekst.json`, `data/norm.json`, `site/data/norm/*.json`).
 7. `scripts/build_dataset.py`: tekstherkenning, gezichten, CSV's en `site/data/*`.
 
 ## Wat is gevuld en waar komt het vandaan

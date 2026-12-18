@@ -1,0 +1,4940 @@
+{
+ "opgehaald": "2026-12-18",
+ "bron": "Provincie Zuid-Holland, Atlas Cultuurhistorie (CHS), kaartdienst Cultuurhistorie_Nederzettingen, laag Molenbiotopen waarden",
+ "bron_url": "https://geoservices.zuid-holland.nl/arcgis/rest/services/Cultuur/Cultuurhistorie_Nederzettingen/MapServer/4",
+ "molens": {
+  "7091": [
+   {
+    "naam": "De Blokker of Blokweerse Molen",
+    "pzh_nummer": "155",
+    "pzh_rijksmonumentnummer": "7091",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 103997.4,
+    "y": 432468.9,
+    "lat": 51.878421,
+    "lon": 4.646503,
+    "type": "wipmolen",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "herbouwd 1995",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/155.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 1
+   }
+  ],
+  "7095": [
+   {
+    "naam": "Kortlandse Molen",
+    "pzh_nummer": "157",
+    "pzh_rijksmonumentnummer": "7095",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 105854.2,
+    "y": 431830.5,
+    "lat": 51.87285,
+    "lon": 4.673558,
+    "type": "ronde stenen grondzeiler",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1890",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/157.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 4
+   }
+  ],
+  "7096": [
+   {
+    "naam": "Souburgse Molen",
+    "pzh_nummer": "158",
+    "pzh_rijksmonumentnummer": "7096",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 106166.8,
+    "y": 430931.7,
+    "lat": 51.864799,
+    "lon": 4.678224,
+    "type": "ronde stenen grondzeiler",
+    "functie": "watermolen met scheprad,",
+    "bouwjaar": "1860",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/158.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 15
+   }
+  ],
+  "7123": [
+   {
+    "naam": "Adermolen",
+    "pzh_nummer": "7",
+    "pzh_rijksmonumentnummer": "7123",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 100206.4,
+    "y": 470285.6,
+    "lat": 52.217933,
+    "lon": 4.585389,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/7.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 30
+   }
+  ],
+  "7124": [
+   {
+    "naam": "Blauwe Molen",
+    "pzh_nummer": "31",
+    "pzh_rijksmonumentnummer": "7124",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 99456.4,
+    "y": 465800.8,
+    "lat": 52.177552,
+    "lon": 4.575149,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/31.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 8
+   }
+  ],
+  "7125": [
+   {
+    "naam": "Buurtermolen",
+    "pzh_nummer": "12",
+    "pzh_rijksmonumentnummer": "7125",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 99770.6,
+    "y": 469243.6,
+    "lat": 52.208525,
+    "lon": 4.579182,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/12.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 1
+   }
+  ],
+  "7126": [
+   {
+    "naam": "Akkerslootmolen",
+    "pzh_nummer": "27",
+    "pzh_rijksmonumentnummer": "7126",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 99549.6,
+    "y": 466943.2,
+    "lat": 52.187829,
+    "lon": 4.576324,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/27.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 2
+   }
+  ],
+  "7128": [
+   {
+    "naam": "Lijkermolen nr.1",
+    "pzh_nummer": "15",
+    "pzh_rijksmonumentnummer": "7129",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 100448.2,
+    "y": 468501.5,
+    "lat": 52.201923,
+    "lon": 4.589213,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/15.pdf"
+    ],
+    "koppeling": "ligging",
+    "afstand_m": 2
+   }
+  ],
+  "7129": [
+   {
+    "naam": "Lijkermolen nr.2",
+    "pzh_nummer": "16",
+    "pzh_rijksmonumentnummer": "7128",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 100149.4,
+    "y": 468214.2,
+    "lat": 52.199311,
+    "lon": 4.58489,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/16.pdf"
+    ],
+    "koppeling": "ligging",
+    "afstand_m": 6
+   }
+  ],
+  "7130": [
+   {
+    "naam": "Googermolen",
+    "pzh_nummer": "8",
+    "pzh_rijksmonumentnummer": "7130",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 103501.0,
+    "y": 470062.6,
+    "lat": 52.216247,
+    "lon": 4.633629,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/8.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 2
+   }
+  ],
+  "7131": [
+   {
+    "naam": "Kaagermolen",
+    "pzh_nummer": "9",
+    "pzh_rijksmonumentnummer": "7131",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 99293.4,
+    "y": 469784.0,
+    "lat": 52.213334,
+    "lon": 4.572112,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/9.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 7
+   }
+  ],
+  "7132": [
+   {
+    "naam": "Rode Molen",
+    "pzh_nummer": "30",
+    "pzh_rijksmonumentnummer": "7132",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 98116.7,
+    "y": 466001.0,
+    "lat": 52.179215,
+    "lon": 4.555531,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/30.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 4
+   }
+  ],
+  "7133": [
+   {
+    "naam": "Moppemolen",
+    "pzh_nummer": "10",
+    "pzh_rijksmonumentnummer": "7153",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 101343.3,
+    "y": 469545.6,
+    "lat": 52.211395,
+    "lon": 4.602141,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/10.pdf"
+    ],
+    "koppeling": "ligging",
+    "afstand_m": 6
+   }
+  ],
+  "7134": [
+   {
+    "naam": "Veendermolen",
+    "pzh_nummer": "32",
+    "pzh_rijksmonumentnummer": "7134",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 102608.4,
+    "y": 465932.5,
+    "lat": 52.179044,
+    "lon": 4.621207,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/32.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 19
+   }
+  ],
+  "7135": [
+   {
+    "naam": "Vrouw Vennermolen",
+    "pzh_nummer": "26",
+    "pzh_rijksmonumentnummer": "7135",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 98417.7,
+    "y": 467270.8,
+    "lat": 52.190658,
+    "lon": 4.55972,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/26.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 3
+   }
+  ],
+  "7136": [
+   {
+    "naam": "Waterloosmolen",
+    "pzh_nummer": "17",
+    "pzh_rijksmonumentnummer": "7136",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 99608.0,
+    "y": 468290.3,
+    "lat": 52.199941,
+    "lon": 4.576959,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/17.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 4
+   }
+  ],
+  "7528": [
+   {
+    "naam": "Molen De Eendracht",
+    "pzh_nummer": "60",
+    "pzh_rijksmonumentnummer": "7528",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 105905.8,
+    "y": 459300.0,
+    "lat": 52.119739,
+    "lon": 4.670371,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/60.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 10
+   }
+  ],
+  "7529": [
+   {
+    "naam": "Molen nr.4",
+    "pzh_nummer": "64",
+    "pzh_rijksmonumentnummer": "7533",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 108704.7,
+    "y": 458887.0,
+    "lat": 52.116268,
+    "lon": 4.711292,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/61.pdf"
+    ],
+    "koppeling": "ligging",
+    "afstand_m": 2
+   }
+  ],
+  "7530": [
+   {
+    "naam": "Steektermolen",
+    "pzh_nummer": "68",
+    "pzh_rijksmonumentnummer": "7530",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 107770.9,
+    "y": 458199.6,
+    "lat": 52.110011,
+    "lon": 4.697754,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/68.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 7
+   }
+  ],
+  "7531": [
+   {
+    "naam": "Molen nr.2",
+    "pzh_nummer": "62",
+    "pzh_rijksmonumentnummer": "7532",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 109607.1,
+    "y": 460298.0,
+    "lat": 52.129024,
+    "lon": 4.724278,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/63.pdf"
+    ],
+    "koppeling": "ligging",
+    "afstand_m": 9
+   }
+  ],
+  "7532": [
+   {
+    "naam": "Molen nr.3",
+    "pzh_nummer": "63",
+    "pzh_rijksmonumentnummer": "7529",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 109447.3,
+    "y": 460064.6,
+    "lat": 52.126913,
+    "lon": 4.721975,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/64.pdf"
+    ],
+    "koppeling": "ligging",
+    "afstand_m": 1
+   }
+  ],
+  "7533": [
+   {
+    "naam": "Molen nr.1",
+    "pzh_nummer": "61",
+    "pzh_rijksmonumentnummer": "7531",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 109390.1,
+    "y": 461003.7,
+    "lat": 52.135349,
+    "lon": 4.721015,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/62.pdf"
+    ],
+    "koppeling": "ligging",
+    "afstand_m": 7
+   }
+  ],
+  "7534": [
+   {
+    "naam": "Dikke Molen",
+    "pzh_nummer": "65",
+    "pzh_rijksmonumentnummer": "7534",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 109532.6,
+    "y": 458230.7,
+    "lat": 52.110438,
+    "lon": 4.723466,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/65.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 4
+   }
+  ],
+  "7535": [
+   {
+    "naam": "Molen De Morgenster",
+    "pzh_nummer": "53",
+    "pzh_rijksmonumentnummer": "7535",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 109779.4,
+    "y": 461927.8,
+    "lat": 52.143686,
+    "lon": 4.726578,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/53.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 7
+   }
+  ],
+  "7537": [
+   {
+    "naam": "Vrouwgeestmolen",
+    "pzh_nummer": "45",
+    "pzh_rijksmonumentnummer": "7537",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 104075.1,
+    "y": 463188.4,
+    "lat": 52.15452,
+    "lon": 4.643061,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/45.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 6
+   }
+  ],
+  "8285": [
+   {
+    "naam": "Jan van Arkel",
+    "pzh_nummer": "189",
+    "pzh_rijksmonumentnummer": "8285",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 127981.9,
+    "y": 431123.9,
+    "lat": 51.868011,
+    "lon": 4.994919,
+    "type": "achtkante stelling korenmolen",
+    "functie": "korenmolen",
+    "bouwjaar": "1851/1852",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/189.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 6
+   }
+  ],
+  "8993": [
+   {
+    "naam": "Molen De Haas",
+    "pzh_nummer": "X2",
+    "pzh_rijksmonumentnummer": "8993",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 97437.2,
+    "y": 454798.2,
+    "lat": 52.078463,
+    "lon": 4.547492,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/73A.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 2
+   }
+  ],
+  "9011": [
+   {
+    "naam": "Molen Den Arend",
+    "pzh_nummer": "110",
+    "pzh_rijksmonumentnummer": "9011",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 113271.6,
+    "y": 438829.1,
+    "lat": 51.936357,
+    "lon": 4.780412,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/110.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 2
+   }
+  ],
+  "9019": [
+   {
+    "naam": "Molen De Bachtenaar",
+    "pzh_nummer": "104",
+    "pzh_rijksmonumentnummer": "9019",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 115996.8,
+    "y": 442748.6,
+    "lat": 51.971783,
+    "lon": 4.819592,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/104.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 3
+   }
+  ],
+  "9349": [
+   {
+    "naam": "Molen De Valk",
+    "pzh_nummer": "103",
+    "pzh_rijksmonumentnummer": "9349",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 89155.1,
+    "y": 443915.7,
+    "lat": 51.979739,
+    "lon": 4.428785,
+    "type": "achtkante grondzeiler",
+    "functie": "watermolen voorheen met scheprad, uitsluitend woonmolen",
+    "bouwjaar": "1772",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/103.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 0
+   }
+  ],
+  "9360": [
+   {
+    "naam": "Molen De Hoop",
+    "pzh_nummer": "128",
+    "pzh_rijksmonumentnummer": "9360",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 76413.3,
+    "y": 429406.3,
+    "lat": 51.847689,
+    "lon": 4.246665,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/128.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 13
+   }
+  ],
+  "9375": [
+   {
+    "naam": "De Bernissemolen",
+    "pzh_nummer": "125",
+    "pzh_rijksmonumentnummer": "9375",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 77143.7,
+    "y": 430692.2,
+    "lat": 51.859347,
+    "lon": 4.256973,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/125.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 1
+   }
+  ],
+  "9417": [
+   {
+    "naam": "Molen De Arend",
+    "pzh_nummer": "131",
+    "pzh_rijksmonumentnummer": "9417",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 77696.2,
+    "y": 426260.5,
+    "lat": 51.819597,
+    "lon": 4.265984,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/131.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 2
+   }
+  ],
+  "9631": [
+   {
+    "naam": "Molen A1",
+    "pzh_nummer": "90A",
+    "pzh_rijksmonumentnummer": "9631",
+    "waarde": "Hoge waarde",
+    "indeling": "gemeentelijke molen",
+    "straal_m": 400,
+    "x": 98407.0,
+    "y": 450123.0,
+    "lat": 52.036546,
+    "lon": 4.562412,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/90A.pdf",
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/molenbiotooprapport_a-1_bleiswijk.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 23
+   }
+  ],
+  "9633": [
+   {
+    "naam": "De Vriendschap",
+    "pzh_nummer": "170",
+    "pzh_rijksmonumentnummer": "9633",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 112780.7,
+    "y": 431458.0,
+    "lat": 51.87007,
+    "lon": 4.774177,
+    "type": "ronde stenen stellingmolen",
+    "functie": "korenmolen",
+    "bouwjaar": "1890",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/170.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 3
+   }
+  ],
+  "9634": [
+   {
+    "naam": "Hofwegense Molen",
+    "pzh_nummer": "171",
+    "pzh_rijksmonumentnummer": "9634",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 114083.4,
+    "y": 431358.3,
+    "lat": 51.869271,
+    "lon": 4.793104,
+    "type": "wipmolen",
+    "functie": "watermolen met vijzel",
+    "bouwjaar": "onbekend",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/171.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 3
+   }
+  ],
+  "9639": [
+   {
+    "naam": "De Wingerdse Molen of Wijngaardse Molen",
+    "pzh_nummer": "168",
+    "pzh_rijksmonumentnummer": "9639",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 110191.2,
+    "y": 430422.2,
+    "lat": 51.860558,
+    "lon": 4.736715,
+    "type": "wipmolen",
+    "functie": "watermolen met vijzel",
+    "bouwjaar": "1513",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/168.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 3
+   }
+  ],
+  "9761": [
+   {
+    "naam": "Molen De Arkduif",
+    "pzh_nummer": "82",
+    "pzh_rijksmonumentnummer": "9761",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 110785.3,
+    "y": 455475.0,
+    "lat": 52.085773,
+    "lon": 4.74211,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/82.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 14
+   }
+  ],
+  "9762": [
+   {
+    "naam": "Weipoortsche Molen",
+    "pzh_nummer": "83",
+    "pzh_rijksmonumentnummer": "9762",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 114390.9,
+    "y": 454755.8,
+    "lat": 52.079585,
+    "lon": 4.794798,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/83.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 14
+   }
+  ],
+  "12159": [
+   {
+    "naam": "Molen De Roos",
+    "pzh_nummer": "95",
+    "pzh_rijksmonumentnummer": "12159",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 83887.6,
+    "y": 447788.6,
+    "lat": 52.013895,
+    "lon": 4.351321,
+    "type": "ronde stenen stellingmolen op zeskante stenen onde",
+    "functie": "korenmolen",
+    "bouwjaar": "1727",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/95.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 5
+   }
+  ],
+  "13606": [
+   {
+    "naam": "Kyck over den Dyck",
+    "pzh_nummer": "206",
+    "pzh_rijksmonumentnummer": "13606",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 106159.9,
+    "y": 425461.0,
+    "lat": 51.815629,
+    "lon": 4.678897,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/206.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 2
+   }
+  ],
+  "16192": [
+   {
+    "naam": "Molen Windvang",
+    "pzh_nummer": "209",
+    "pzh_rijksmonumentnummer": "16192",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 57540.7,
+    "y": 426509.1,
+    "lat": 51.818674,
+    "lon": 3.973654,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/209.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 2
+   }
+  ],
+  "16256": [
+   {
+    "naam": "Molen De Zwaan",
+    "pzh_nummer": "207",
+    "pzh_rijksmonumentnummer": "16256",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 54468.0,
+    "y": 425263.2,
+    "lat": 51.806934,
+    "lon": 3.929463,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/207.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 2
+   }
+  ],
+  "16259": [
+   {
+    "naam": "Molen De Hoop",
+    "pzh_nummer": "208",
+    "pzh_rijksmonumentnummer": "16259",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 54736.5,
+    "y": 425881.4,
+    "lat": 51.812537,
+    "lon": 3.933176,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/208.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 19
+   }
+  ],
+  "16270": [
+   {
+    "naam": "Molen Korenlust",
+    "pzh_nummer": "210",
+    "pzh_rijksmonumentnummer": "16270",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 61452.0,
+    "y": 425050.1,
+    "lat": 51.806233,
+    "lon": 4.030762,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/210.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 2
+   }
+  ],
+  "16690": [
+   {
+    "naam": "Nooit Volmaakt",
+    "pzh_nummer": "190",
+    "pzh_rijksmonumentnummer": "16690",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 126722.0,
+    "y": 427251.2,
+    "lat": 51.83314,
+    "lon": 4.976944,
+    "type": "ronde stenen stellingmolen",
+    "functie": "korenmolen",
+    "bouwjaar": "1718, in 1763 verhoogd met 4 meter",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/190.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 3
+   }
+  ],
+  "16691": [
+   {
+    "naam": "De Hoop",
+    "pzh_nummer": "191",
+    "pzh_rijksmonumentnummer": "16691",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 127059.3,
+    "y": 426678.6,
+    "lat": 51.82801,
+    "lon": 4.981883,
+    "type": "ronde stenen stellingmolen",
+    "functie": "korenmolen",
+    "bouwjaar": "1764",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/191.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 4
+   }
+  ],
+  "16692": [
+   {
+    "naam": "De Oostmolen",
+    "pzh_nummer": "186",
+    "pzh_rijksmonumentnummer": "16692",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 124406.5,
+    "y": 428019.2,
+    "lat": 51.839921,
+    "lon": 4.943284,
+    "type": "wipmolen",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1817",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/186.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 6
+   }
+  ],
+  "16693": [
+   {
+    "naam": "De Westmolen",
+    "pzh_nummer": "185",
+    "pzh_rijksmonumentnummer": "16693",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 124187.8,
+    "y": 428060.3,
+    "lat": 51.840279,
+    "lon": 4.940106,
+    "type": "wipmolen",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1814",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/185.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 7
+   }
+  ],
+  "16918": [
+   {
+    "naam": "Haastrechtse Molen",
+    "pzh_nummer": "99",
+    "pzh_rijksmonumentnummer": "16918",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 110383.4,
+    "y": 446680.7,
+    "lat": 52.006701,
+    "lon": 4.737393,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/99.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 4
+   }
+  ],
+  "16919": [
+   {
+    "naam": "Molen 't Slot",
+    "pzh_nummer": "98",
+    "pzh_rijksmonumentnummer": "16919",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 108842.4,
+    "y": 446761.3,
+    "lat": 52.007299,
+    "lon": 4.714941,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/98.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 5
+   }
+  ],
+  "16957": [
+   {
+    "naam": "Molen De Rode Leeuw",
+    "pzh_nummer": "97",
+    "pzh_rijksmonumentnummer": "16957",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 108344.3,
+    "y": 446804.9,
+    "lat": 52.00765,
+    "lon": 4.707682,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/97.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 3
+   }
+  ],
+  "17033": [
+   {
+    "naam": "Goudriaanse Molen",
+    "pzh_nummer": "180",
+    "pzh_rijksmonumentnummer": "17033",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 120510.6,
+    "y": 435216.7,
+    "lat": 51.904385,
+    "lon": 4.886034,
+    "type": "achtkante grondzeiler",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1779",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/180.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 3
+   }
+  ],
+  "17063": [
+   {
+    "naam": "Molen Windlust",
+    "pzh_nummer": "196",
+    "pzh_rijksmonumentnummer": "17063",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 78435.0,
+    "y": 423595.9,
+    "lat": 51.795752,
+    "lon": 4.277288,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/196.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 2
+   }
+  ],
+  "17406": [
+   {
+    "naam": "Molen 't Vliegend Hert",
+    "pzh_nummer": "205",
+    "pzh_rijksmonumentnummer": "17406",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 101806.0,
+    "y": 421839.4,
+    "lat": 51.782681,
+    "lon": 4.616316,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/205.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 10
+   }
+  ],
+  "17890": [
+   {
+    "naam": "Molen De Korenaar",
+    "pzh_nummer": "86",
+    "pzh_rijksmonumentnummer": "17890",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 76057.1,
+    "y": 451938.7,
+    "lat": 52.050132,
+    "lon": 4.236318,
+    "type": "ronde stenen stellingmolen op vierkante stenen voe",
+    "functie": "korenmolen",
+    "bouwjaar": "1721",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/86.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 3
+   }
+  ],
+  "18073": [
+   {
+    "naam": "Laakmolen",
+    "pzh_nummer": "81",
+    "pzh_rijksmonumentnummer": "18073",
+    "waarde": "Hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 82678.1,
+    "y": 453809.6,
+    "lat": 52.067848,
+    "lon": 4.332431,
+    "type": "achtkante grondzeiler",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1699",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/81.pdf",
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/molenbiotooprapport_laakmolen_den_haag.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 8
+   }
+  ],
+  "18108": [
+   {
+    "naam": "Nieuwe Veenmolen of Boschmolen",
+    "pzh_nummer": "75",
+    "pzh_rijksmonumentnummer": "18108",
+    "waarde": "Hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 83965.4,
+    "y": 455635.4,
+    "lat": 52.084423,
+    "lon": 4.350822,
+    "type": "achtkante grondzeiler",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1654",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/75.pdf",
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/molenbiotooprapport_nieuwe_veenmolen_den_haag.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 3
+   }
+  ],
+  "18159": [
+   {
+    "naam": "Korenmolen Maat",
+    "pzh_nummer": "100",
+    "pzh_rijksmonumentnummer": "18159",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 70948.8,
+    "y": 445846.7,
+    "lat": 51.994635,
+    "lon": 4.163358,
+    "type": "achtkante stellingmolen",
+    "functie": "korenmolen",
+    "bouwjaar": "1908",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/100.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 0
+   }
+  ],
+  "18768": [
+   {
+    "naam": "De Gelkenes Molen of Peilmolen",
+    "pzh_nummer": "175",
+    "pzh_rijksmonumentnummer": "18768",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 116159.4,
+    "y": 436815.1,
+    "lat": 51.918464,
+    "lon": 4.822629,
+    "type": "wipmolen",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "< 1590",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/175.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 5
+   }
+  ],
+  "18769": [
+   {
+    "naam": "De Graaflandse Molen",
+    "pzh_nummer": "176",
+    "pzh_rijksmonumentnummer": "18769",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 116410.2,
+    "y": 436471.1,
+    "lat": 51.91539,
+    "lon": 4.826313,
+    "type": "wipmolen",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "<  1596",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/176.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 6
+   }
+  ],
+  "18770": [
+   {
+    "naam": "De Achtkante Molen",
+    "pzh_nummer": "177",
+    "pzh_rijksmonumentnummer": "18770",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 116788.1,
+    "y": 435987.7,
+    "lat": 51.911071,
+    "lon": 4.83186,
+    "type": "achtkante grondzeiler",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1805",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/177.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 7
+   }
+  ],
+  "18771": [
+   {
+    "naam": "De Achterlandse Molen",
+    "pzh_nummer": "178",
+    "pzh_rijksmonumentnummer": "18771",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 117283.4,
+    "y": 435389.8,
+    "lat": 51.905731,
+    "lon": 4.839122,
+    "type": "wipmolen",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "< 1596",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/178.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 2
+   }
+  ],
+  "20041": [
+   {
+    "naam": "Schaapweimolen",
+    "pzh_nummer": "90",
+    "pzh_rijksmonumentnummer": "20041",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 81134.1,
+    "y": 448118.1,
+    "lat": 52.016496,
+    "lon": 4.311146,
+    "type": "achtkante grondzeiler",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1826, verplaatst in 1988",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/90.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 4
+   }
+  ],
+  "20264": [
+   {
+    "naam": "De Tiendwegse Molen",
+    "pzh_nummer": "174",
+    "pzh_rijksmonumentnummer": "20264",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 117315.1,
+    "y": 428194.7,
+    "lat": 51.841065,
+    "lon": 4.840369,
+    "type": "wipmolen",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "< 1871, in 1907 herbouw na overplaatsing",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/174.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 2
+   }
+  ],
+  "21061": [
+   {
+    "naam": "Molen Nieuw Leven",
+    "pzh_nummer": "73",
+    "pzh_rijksmonumentnummer": "21061",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 100109.2,
+    "y": 456759.4,
+    "lat": 52.09636,
+    "lon": 4.586151,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/73.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 22
+   }
+  ],
+  "21063": [
+   {
+    "naam": "Molen De Rooie Wip",
+    "pzh_nummer": "67",
+    "pzh_rijksmonumentnummer": "21063",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 100108.8,
+    "y": 458948.2,
+    "lat": 52.116032,
+    "lon": 4.585792,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/67.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 2
+   }
+  ],
+  "21064": [
+   {
+    "naam": "Groenendijkse Molen",
+    "pzh_nummer": "57",
+    "pzh_rijksmonumentnummer": "21064",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 98644.2,
+    "y": 460005.6,
+    "lat": 52.125388,
+    "lon": 4.564237,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/57.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 6
+   }
+  ],
+  "21065": [
+   {
+    "naam": "Blauwe Wip of Geremolen",
+    "pzh_nummer": "70",
+    "pzh_rijksmonumentnummer": "21065",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 101085.2,
+    "y": 457910.0,
+    "lat": 52.106797,
+    "lon": 4.600211,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/70.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 2
+   }
+  ],
+  "21066": [
+   {
+    "naam": "Rietveldse Molen",
+    "pzh_nummer": "71",
+    "pzh_rijksmonumentnummer": "21066",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 102009.0,
+    "y": 457403.2,
+    "lat": 52.102332,
+    "lon": 4.613774,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/71.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 9
+   }
+  ],
+  "21067": [
+   {
+    "naam": "Rijnenburgermolen",
+    "pzh_nummer": "58",
+    "pzh_rijksmonumentnummer": "21067",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 100696.6,
+    "y": 459962.6,
+    "lat": 52.125207,
+    "lon": 4.594212,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/58.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 6
+   }
+  ],
+  "21215": [
+   {
+    "naam": "Molen Landzicht",
+    "pzh_nummer": "136",
+    "pzh_rijksmonumentnummer": "21215",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 98713.2,
+    "y": 428412.8,
+    "lat": 51.841457,
+    "lon": 4.570431,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/136.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 3
+   }
+  ],
+  "21359": [
+   {
+    "naam": "Molen Goidschalxoord",
+    "pzh_nummer": "194",
+    "pzh_rijksmonumentnummer": "21359",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 90495.9,
+    "y": 426958.9,
+    "lat": 51.827501,
+    "lon": 4.451476,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/194.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 4
+   }
+  ],
+  "21410": [
+   {
+    "naam": "Molen De Hoop",
+    "pzh_nummer": "129",
+    "pzh_rijksmonumentnummer": "21410",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 68156.2,
+    "y": 426947.7,
+    "lat": 51.824369,
+    "lon": 4.127474,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/129.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 5
+   }
+  ],
+  "21438": [
+   {
+    "naam": "Zeezicht",
+    "pzh_nummer": "126",
+    "pzh_rijksmonumentnummer": "21438",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 69019.8,
+    "y": 429645.1,
+    "lat": 51.848744,
+    "lon": 4.139326,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/126.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 5
+   }
+  ],
+  "22625": [
+   {
+    "naam": "Oudendijkse Molen of Lutjeswaardse Molen",
+    "pzh_nummer": "183",
+    "pzh_rijksmonumentnummer": "22625",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 123320.2,
+    "y": 432453.9,
+    "lat": 51.87972,
+    "lon": 4.927113,
+    "type": "wipmolen",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1683",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/183.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 1
+   }
+  ],
+  "22627": [
+   {
+    "naam": "De Scheiwijkse Molen",
+    "pzh_nummer": "184",
+    "pzh_rijksmonumentnummer": "22627",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 122803.0,
+    "y": 431042.9,
+    "lat": 51.867008,
+    "lon": 4.919734,
+    "type": "wipmolen",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1638",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/184.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 6
+   }
+  ],
+  "23533": [
+   {
+    "naam": "Molen De Geregtigheid",
+    "pzh_nummer": "20",
+    "pzh_rijksmonumentnummer": "23533",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 89082.0,
+    "y": 467350.7,
+    "lat": 52.19034,
+    "lon": 4.423193,
+    "type": "ronde stenen stellingmolen",
+    "functie": "korenmolen",
+    "bouwjaar": "1740",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/20.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer",
+    "afstand_m": 30
+   }
+  ],
+  "23799": [
+   {
+    "naam": "Hondsdijkse Molen",
+    "pzh_nummer": "52",
+    "pzh_rijksmonumentnummer": "23799",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 100170.3,
+    "y": 461687.8,
+    "lat": 52.140659,
+    "lon": 4.586249,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/52.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 18
+   }
+  ],
+  "23933": [
+   {
+    "naam": "De Westermolen",
+    "pzh_nummer": "179",
+    "pzh_rijksmonumentnummer": "23933",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 120140.5,
+    "y": 436256.5,
+    "lat": 51.913707,
+    "lon": 4.880552,
+    "type": "wipmolen",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1652",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/179.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 3
+   }
+  ],
+  "24697": [
+   {
+    "naam": "Stadsmolen",
+    "pzh_nummer": "35",
+    "pzh_rijksmonumentnummer": "24697",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 94152.2,
+    "y": 465300.9,
+    "lat": 52.172501,
+    "lon": 4.4977,
+    "type": "ronde stenen grondzeiler",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1981",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/35.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 14
+   }
+  ],
+  "25651": [
+   {
+    "naam": "Kikkermolen",
+    "pzh_nummer": "28",
+    "pzh_rijksmonumentnummer": "25651",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 93435.9,
+    "y": 465793.1,
+    "lat": 52.176845,
+    "lon": 4.48714,
+    "type": "wipmolen",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1752",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/28.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 1
+   }
+  ],
+  "25652": [
+   {
+    "naam": "Marendijkmolen",
+    "pzh_nummer": "34",
+    "pzh_rijksmonumentnummer": "25652",
+    "waarde": "Hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 93431.7,
+    "y": 465353.6,
+    "lat": 52.172895,
+    "lon": 4.487158,
+    "type": "wipmolen",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1735",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/34.pdf",
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/molenbiotooprapport_maredijkmolen_leiden.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 1
+   }
+  ],
+  "25653": [
+   {
+    "naam": "Molen De Heesterboom",
+    "pzh_nummer": "37",
+    "pzh_rijksmonumentnummer": "25653",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 92408.2,
+    "y": 463576.5,
+    "lat": 52.156809,
+    "lon": 4.472525,
+    "type": "achtkante stellingmolen op zaagschuur",
+    "functie": "houtzaagmolen",
+    "bouwjaar": "1804",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/37"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 8
+   }
+  ],
+  "25654": [
+   {
+    "naam": "Molen De Herder",
+    "pzh_nummer": "29",
+    "pzh_rijksmonumentnummer": "25654",
+    "waarde": "Hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 93565.5,
+    "y": 465424.4,
+    "lat": 52.173546,
+    "lon": 4.489101,
+    "type": "achtkante stellingmolen op zaagschuur",
+    "functie": "houtzaagmolen",
+    "bouwjaar": "1884",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/29.pdf",
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/molenbiotooprapport_de_herder_leiden.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 9
+   }
+  ],
+  "25655": [
+   {
+    "naam": "Molen De Valk",
+    "pzh_nummer": "38",
+    "pzh_rijksmonumentnummer": "25655",
+    "waarde": "Hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 93368.2,
+    "y": 464418.7,
+    "lat": 52.164485,
+    "lon": 4.4864,
+    "type": "ronde stenen stellingmolen",
+    "functie": "korenmolen",
+    "bouwjaar": "1743",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/38.pdf",
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/molenbiotooprapport_de_valk_leiden.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 9
+   }
+  ],
+  "25659": [
+   {
+    "naam": "Rodenburgermolen",
+    "pzh_nummer": "47",
+    "pzh_rijksmonumentnummer": "25659",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 94500.5,
+    "y": 462400.9,
+    "lat": 52.146476,
+    "lon": 4.503306,
+    "type": "ronde stenen grondzeiler",
+    "functie": "watermolen (voorheen met scheprad, niet bedrijfsvaardig )",
+    "bouwjaar": "1893",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/47.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 12
+   }
+  ],
+  "25681": [
+   {
+    "naam": "Stevenshofjesmolen",
+    "pzh_nummer": "46",
+    "pzh_rijksmonumentnummer": "25681",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 90387.9,
+    "y": 462920.7,
+    "lat": 52.150683,
+    "lon": 4.44313,
+    "type": "ronde stenen grondzeiler",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1797",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/46.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 3
+   }
+  ],
+  "25699": [
+   {
+    "naam": "Doeshofmolen",
+    "pzh_nummer": "43",
+    "pzh_rijksmonumentnummer": "25699",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 98064.8,
+    "y": 463372.1,
+    "lat": 52.155583,
+    "lon": 4.555213,
+    "type": "achtkante grondzeiler",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1830",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/43.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 4
+   }
+  ],
+  "25700": [
+   {
+    "naam": "Munnikenmolen",
+    "pzh_nummer": "39",
+    "pzh_rijksmonumentnummer": "25700",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 97877.2,
+    "y": 463389.3,
+    "lat": 52.155719,
+    "lon": 4.552469,
+    "type": "wipmolen",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1890",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/39.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 1
+   }
+  ],
+  "25701": [
+   {
+    "naam": "Bosmolen",
+    "pzh_nummer": "40",
+    "pzh_rijksmonumentnummer": "25701",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 101609.9,
+    "y": 463473.4,
+    "lat": 52.156848,
+    "lon": 4.606997,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/40.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 0
+   }
+  ],
+  "25702": [
+   {
+    "naam": "Kalkmolen",
+    "pzh_nummer": "48",
+    "pzh_rijksmonumentnummer": "25702",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 98874.9,
+    "y": 463933.7,
+    "lat": 52.160714,
+    "lon": 4.566956,
+    "type": "wipmolen",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1685",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/48.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 3
+   }
+  ],
+  "25703": [
+   {
+    "naam": "Zijllaanmolen",
+    "pzh_nummer": "36",
+    "pzh_rijksmonumentnummer": "25703",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 96019.1,
+    "y": 465089.8,
+    "lat": 52.170807,
+    "lon": 4.525024,
+    "type": "achtkante grondzeiler",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1850",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/36.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 6
+   }
+  ],
+  "25704": [
+   {
+    "naam": "Achthovense molen",
+    "pzh_nummer": "44",
+    "pzh_rijksmonumentnummer": "25704",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 98193.9,
+    "y": 463305.4,
+    "lat": 52.154998,
+    "lon": 4.55711,
+    "type": "wipmolen",
+    "functie": "watermolen met vijzel",
+    "bouwjaar": "1893",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/44.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 3
+   }
+  ],
+  "25724": [
+   {
+    "naam": "Bovenmolen",
+    "pzh_nummer": "77",
+    "pzh_rijksmonumentnummer": "25724",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 88661.0,
+    "y": 455019.1,
+    "lat": 52.079467,
+    "lon": 4.41944,
+    "type": "achtkante grondzeiler",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1672",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/77.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 2
+   }
+  ],
+  "25725": [
+   {
+    "naam": "Middelmolen",
+    "pzh_nummer": "78",
+    "pzh_rijksmonumentnummer": "25725",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 88741.8,
+    "y": 454898.2,
+    "lat": 52.07839,
+    "lon": 4.420642,
+    "type": "achtkante grondzeiler",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1672",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/78.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 3
+   }
+  ],
+  "25726": [
+   {
+    "naam": "Ondermolen",
+    "pzh_nummer": "79",
+    "pzh_rijksmonumentnummer": "25726",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 88826.6,
+    "y": 454781.2,
+    "lat": 52.077349,
+    "lon": 4.421902,
+    "type": "achtkante grondzeiler",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1903",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/79.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 3
+   }
+  ],
+  "25903": [
+   {
+    "naam": "Lageveense molen",
+    "pzh_nummer": "2",
+    "pzh_rijksmonumentnummer": "25903",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 96172.4,
+    "y": 475503.2,
+    "lat": 52.264408,
+    "lon": 4.525457,
+    "type": "wipmolen",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1890",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/2.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 5
+   }
+  ],
+  "25907": [
+   {
+    "naam": "Lisserpoelmolen",
+    "pzh_nummer": "5",
+    "pzh_rijksmonumentnummer": "25907",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 97979.6,
+    "y": 471687.4,
+    "lat": 52.230305,
+    "lon": 4.55257,
+    "type": "achtkante grondzeiler",
+    "functie": "watermolen met vijzel",
+    "bouwjaar": "ca. 1676",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/5.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 7
+   }
+  ],
+  "26541": [
+   {
+    "naam": "Molen De Hoop",
+    "pzh_nummer": "203",
+    "pzh_rijksmonumentnummer": "26541",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 97446.9,
+    "y": 421811.3,
+    "lat": 51.781996,
+    "lon": 4.553156,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/203.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer",
+    "afstand_m": 35
+   }
+  ],
+  "26545": [
+   {
+    "naam": "Sint Anthonymolen of Polderse Molen",
+    "pzh_nummer": "202",
+    "pzh_rijksmonumentnummer": "26545",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 96695.1,
+    "y": 422423.9,
+    "lat": 51.787424,
+    "lon": 4.542158,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/202.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 25
+   }
+  ],
+  "26592": [
+   {
+    "naam": "Dijkmolen",
+    "pzh_nummer": "112",
+    "pzh_rijksmonumentnummer": "26592",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 78430.6,
+    "y": 439933.1,
+    "lat": 51.942572,
+    "lon": 4.273598,
+    "type": "achtkante grondzeiler",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1718",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/112.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 7
+   }
+  ],
+  "26626": [
+   {
+    "naam": "Wippersmolen",
+    "pzh_nummer": "115",
+    "pzh_rijksmonumentnummer": "26626",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 77846.7,
+    "y": 437971.6,
+    "lat": 51.924865,
+    "lon": 4.265546,
+    "type": "ronde stenen grondzeiler",
+    "functie": "watermolen voorheen met scheprad",
+    "bouwjaar": "1726",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/115.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 3
+   }
+  ],
+  "26629": [
+   {
+    "naam": "Molen De Hoop",
+    "pzh_nummer": "116",
+    "pzh_rijksmonumentnummer": "26629",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 77232.5,
+    "y": 437311.2,
+    "lat": 51.918843,
+    "lon": 4.256769,
+    "type": "ronde stenen stellingmolen",
+    "functie": "korenmolen",
+    "bouwjaar": "1792",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/116.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 5
+   }
+  ],
+  "28423": [
+   {
+    "naam": "De Stijve Molen of Broekse Molen",
+    "pzh_nummer": "181",
+    "pzh_rijksmonumentnummer": "28423",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 125501.4,
+    "y": 436381.8,
+    "lat": 51.915144,
+    "lon": 4.958454,
+    "type": "wipmolen",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1665",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/181.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 3
+   }
+  ],
+  "29799": [
+   {
+    "naam": "Molen d'Oranjeboom",
+    "pzh_nummer": "216",
+    "pzh_rijksmonumentnummer": "29799",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 70723.2,
+    "y": 414944.0,
+    "lat": 51.716888,
+    "lon": 4.167619,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/216.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 5
+   }
+  ],
+  "29876": [
+   {
+    "naam": "Molen De Korenbloem",
+    "pzh_nummer": "212",
+    "pzh_rijksmonumentnummer": "29876",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 69548.7,
+    "y": 419927.6,
+    "lat": 51.761497,
+    "lon": 4.149401,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/212.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 8
+   }
+  ],
+  "29877": [
+   {
+    "naam": "Molen De Korenaar",
+    "pzh_nummer": "214",
+    "pzh_rijksmonumentnummer": "29877",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 75565.7,
+    "y": 416589.7,
+    "lat": 51.732387,
+    "lon": 4.237307,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/214.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 3
+   }
+  ],
+  "29966": [
+   {
+    "naam": "De Middelmolen of Middenmolen",
+    "pzh_nummer": "172",
+    "pzh_rijksmonumentnummer": "29966",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 114698.6,
+    "y": 431034.0,
+    "lat": 51.866401,
+    "lon": 4.802073,
+    "type": "wipmolen",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1655",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/172.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 1
+   }
+  ],
+  "29967": [
+   {
+    "naam": "De Kerkmolen",
+    "pzh_nummer": "173",
+    "pzh_rijksmonumentnummer": "29967",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 116073.6,
+    "y": 432061.6,
+    "lat": 51.875734,
+    "lon": 4.82192,
+    "type": "ronde stenen grondzeiler",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1844",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/173.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 3
+   }
+  ],
+  "30043": [
+   {
+    "naam": "Molen De Vier Winden",
+    "pzh_nummer": "89",
+    "pzh_rijksmonumentnummer": "30043",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 72042.1,
+    "y": 449789.2,
+    "lat": 52.030228,
+    "lon": 4.178318,
+    "type": "ronde stenen stellingmolen",
+    "functie": "korenmolen",
+    "bouwjaar": "1882",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/89.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 4
+   }
+  ],
+  "30150": [
+   {
+    "naam": "Molen De Goede Hoop",
+    "pzh_nummer": "199",
+    "pzh_rijksmonumentnummer": "30150",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 93026.6,
+    "y": 423253.2,
+    "lat": 51.794483,
+    "lon": 4.488847,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/199.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer",
+    "afstand_m": 134
+   }
+  ],
+  "30151": [
+   {
+    "naam": "Oostmolen",
+    "pzh_nummer": "200",
+    "pzh_rijksmonumentnummer": "30151",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 95780.2,
+    "y": 424127.5,
+    "lat": 51.802639,
+    "lon": 4.528609,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/200.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 9
+   }
+  ],
+  "30393": [
+   {
+    "naam": "Molen De Swaen",
+    "pzh_nummer": "195",
+    "pzh_rijksmonumentnummer": "30393",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 82550.3,
+    "y": 425455.3,
+    "lat": 51.813012,
+    "lon": 4.336546,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/195.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 4
+   }
+  ],
+  "30538": [
+   {
+    "naam": "De Hoge Molen",
+    "pzh_nummer": "153",
+    "pzh_rijksmonumentnummer": "30538",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 104185.3,
+    "y": 433296.7,
+    "lat": 51.885878,
+    "lon": 4.649109,
+    "type": "achtkante grondzeiler",
+    "functie": "watermolen met vijzel",
+    "bouwjaar": "1740",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/153.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 8
+   }
+  ],
+  "30539": [
+   {
+    "naam": "Lage, Kleine of Lekkerlandse Molen",
+    "pzh_nummer": "154",
+    "pzh_rijksmonumentnummer": "30539",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 104381.9,
+    "y": 433068.3,
+    "lat": 51.883843,
+    "lon": 4.651999,
+    "type": "achtkante grondzeiler",
+    "functie": "watermolen met vijzel",
+    "bouwjaar": "1761",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/154.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 3
+   }
+  ],
+  "30543": [
+   {
+    "naam": "Nederwaard Molen nummer 1",
+    "pzh_nummer": "137",
+    "pzh_rijksmonumentnummer": "30543",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 103511.9,
+    "y": 433173.5,
+    "lat": 51.884709,
+    "lon": 4.639348,
+    "type": "ronde stenen grondzeiler",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1738",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/137.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 2
+   }
+  ],
+  "30544": [
+   {
+    "naam": "Nederwaard Molen nummer 2",
+    "pzh_nummer": "138",
+    "pzh_rijksmonumentnummer": "30544",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 103553.1,
+    "y": 433025.4,
+    "lat": 51.883381,
+    "lon": 4.639968,
+    "type": "ronde stenen grondzeiler",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1738",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/138.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 0
+   }
+  ],
+  "30545": [
+   {
+    "naam": "Nederwaard Molen nummer 3",
+    "pzh_nummer": "139",
+    "pzh_rijksmonumentnummer": "30545",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 103653.4,
+    "y": 432918.5,
+    "lat": 51.882429,
+    "lon": 4.641441,
+    "type": "ronde stenen grondzeiler",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1738",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/139.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 2
+   }
+  ],
+  "30546": [
+   {
+    "naam": "Nederwaard Molen nummer 4",
+    "pzh_nummer": "140",
+    "pzh_rijksmonumentnummer": "30546",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 103684.4,
+    "y": 432779.8,
+    "lat": 51.881186,
+    "lon": 4.641912,
+    "type": "ronde stenen grondzeiler",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1738",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/140.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 3
+   }
+  ],
+  "30547": [
+   {
+    "naam": "Nederwaard Molen nummer 5",
+    "pzh_nummer": "141",
+    "pzh_rijksmonumentnummer": "30547",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 103788.0,
+    "y": 432667.2,
+    "lat": 51.880183,
+    "lon": 4.643432,
+    "type": "ronde stenen grondzeiler",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1738",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/141.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 2
+   }
+  ],
+  "30548": [
+   {
+    "naam": "Nederwaard Molen nummer 6",
+    "pzh_nummer": "142",
+    "pzh_rijksmonumentnummer": "30548",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 103623.9,
+    "y": 432632.6,
+    "lat": 51.879857,
+    "lon": 4.641054,
+    "type": "ronde stenen grondzeiler",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1738",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/142.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 1
+   }
+  ],
+  "30549": [
+   {
+    "naam": "Nederwaard Molen nummer 7",
+    "pzh_nummer": "143",
+    "pzh_rijksmonumentnummer": "30549",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 103528.5,
+    "y": 432543.9,
+    "lat": 51.879052,
+    "lon": 4.639682,
+    "type": "ronde stenen grondzeiler",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1738",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/143.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 3
+   }
+  ],
+  "30550": [
+   {
+    "naam": "Nederwaard Molen nummer 8",
+    "pzh_nummer": "144",
+    "pzh_rijksmonumentnummer": "30550",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 103471.1,
+    "y": 432435.8,
+    "lat": 51.878074,
+    "lon": 4.638865,
+    "type": "ronde stenen grondzeiler",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1738",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/144.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 2
+   }
+  ],
+  "30551": [
+   {
+    "naam": "Overwaard Molen nummer 1",
+    "pzh_nummer": "145",
+    "pzh_rijksmonumentnummer": "30551",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 103729.2,
+    "y": 433116.6,
+    "lat": 51.884217,
+    "lon": 4.642512,
+    "type": "achtkante grondzeiler",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1740",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/145.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 3
+   }
+  ],
+  "30552": [
+   {
+    "naam": "Overwaard Molen nummer 2",
+    "pzh_nummer": "146",
+    "pzh_rijksmonumentnummer": "30552",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 103866.7,
+    "y": 432862.2,
+    "lat": 51.881944,
+    "lon": 4.644547,
+    "type": "achtkante grondzeiler",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1740 / 1984",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/146.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 4
+   }
+  ],
+  "30553": [
+   {
+    "naam": "Overwaard Molen nummer 3",
+    "pzh_nummer": "147",
+    "pzh_rijksmonumentnummer": "30553",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 103943.2,
+    "y": 432714.6,
+    "lat": 51.880623,
+    "lon": 4.645679,
+    "type": "achtkante grondzeiler",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1740",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/147.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 3
+   }
+  ],
+  "30554": [
+   {
+    "naam": "Overwaard Molen nummer 4",
+    "pzh_nummer": "148",
+    "pzh_rijksmonumentnummer": "30554",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 104023.7,
+    "y": 432594.3,
+    "lat": 51.87955,
+    "lon": 4.646867,
+    "type": "achtkante grondzeiler",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1740",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/148.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 5
+   }
+  ],
+  "30555": [
+   {
+    "naam": "Overwaard Molen nummer 5",
+    "pzh_nummer": "149",
+    "pzh_rijksmonumentnummer": "30555",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 104182.6,
+    "y": 432546.2,
+    "lat": 51.879132,
+    "lon": 4.649181,
+    "type": "achtkante grondzeiler",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1740",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/149.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 1
+   }
+  ],
+  "30556": [
+   {
+    "naam": "Overwaard Molen nummer 6",
+    "pzh_nummer": "150",
+    "pzh_rijksmonumentnummer": "30556",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 104351.9,
+    "y": 432492.9,
+    "lat": 51.878668,
+    "lon": 4.651648,
+    "type": "achtkante grondzeiler",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1740",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/150.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 3
+   }
+  ],
+  "30557": [
+   {
+    "naam": "Overwaard Molen nummer 7",
+    "pzh_nummer": "151",
+    "pzh_rijksmonumentnummer": "30557",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 104512.1,
+    "y": 432436.1,
+    "lat": 51.878173,
+    "lon": 4.653983,
+    "type": "achtkante grondzeiler",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1740",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/151.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 4
+   }
+  ],
+  "30558": [
+   {
+    "naam": "Overwaard Molen nummer 8",
+    "pzh_nummer": "152",
+    "pzh_rijksmonumentnummer": "30558",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 104670.9,
+    "y": 432375.9,
+    "lat": 51.877646,
+    "lon": 4.656297,
+    "type": "achtkante grondzeiler",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1740",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/152.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 3
+   }
+  ],
+  "30640": [
+   {
+    "naam": "Boterslootse Molen",
+    "pzh_nummer": "182",
+    "pzh_rijksmonumentnummer": "30640",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 124796.3,
+    "y": 434772.8,
+    "lat": 51.900644,
+    "lon": 4.948348,
+    "type": "wipmolen",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1837",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/182.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 4
+   }
+  ],
+  "30766": [
+   {
+    "naam": "Hoogewegse molen",
+    "pzh_nummer": "6",
+    "pzh_rijksmonumentnummer": "30766",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 92068.9,
+    "y": 471186.2,
+    "lat": 52.225159,
+    "lon": 4.466156,
+    "type": "wipmolen",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "ca. 1711",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/6.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 4
+   }
+  ],
+  "30774": [
+   {
+    "naam": "Hogeveense molen",
+    "pzh_nummer": "1",
+    "pzh_rijksmonumentnummer": "30774",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 95991.9,
+    "y": 475427.8,
+    "lat": 52.263711,
+    "lon": 4.522826,
+    "type": "achtkante grondzeiler",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1654",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/1.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 25
+   }
+  ],
+  "30780": [
+   {
+    "naam": "Molen Windlust",
+    "pzh_nummer": "87",
+    "pzh_rijksmonumentnummer": "30780",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 87500.5,
+    "y": 450335.7,
+    "lat": 52.037237,
+    "lon": 4.403439,
+    "type": "achtkante stellingmolen",
+    "functie": "korenmolen",
+    "bouwjaar": "1885",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/87.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 19
+   }
+  ],
+  "31250": [
+   {
+    "naam": "Oudehofmolen",
+    "pzh_nummer": "22",
+    "pzh_rijksmonumentnummer": "31250",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 92487.5,
+    "y": 466906.6,
+    "lat": 52.186745,
+    "lon": 4.47307,
+    "type": "wipmolen",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "ca. 1783",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/22.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 6
+   }
+  ],
+  "31701": [
+   {
+    "naam": "Molen Windlust",
+    "pzh_nummer": "219",
+    "pzh_rijksmonumentnummer": "31701",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 78592.8,
+    "y": 411643.1,
+    "lat": 51.688352,
+    "lon": 4.282206,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/219.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 7
+   }
+  ],
+  "31704": [
+   {
+    "naam": "Molen De Bommelaer",
+    "pzh_nummer": "217",
+    "pzh_rijksmonumentnummer": "31704",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 77921.8,
+    "y": 415006.2,
+    "lat": 51.718485,
+    "lon": 4.271759,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/217.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 5
+   }
+  ],
+  "31710": [
+   {
+    "naam": "Molen De Korenbloem",
+    "pzh_nummer": "218",
+    "pzh_rijksmonumentnummer": "31710",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 73269.0,
+    "y": 412007.5,
+    "lat": 51.690876,
+    "lon": 4.205143,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/218.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 2
+   }
+  ],
+  "31893": [
+   {
+    "naam": "Kooiwijkse Molen",
+    "pzh_nummer": "159",
+    "pzh_rijksmonumentnummer": "31893",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 107276.7,
+    "y": 430635.2,
+    "lat": 51.86223,
+    "lon": 4.694378,
+    "type": "ronde stenen grondzeiler",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1866",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/159.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 6
+   }
+  ],
+  "31895": [
+   {
+    "naam": "De Hoop",
+    "pzh_nummer": "167",
+    "pzh_rijksmonumentnummer": "31895",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 109833.6,
+    "y": 430380.4,
+    "lat": 51.860153,
+    "lon": 4.731528,
+    "type": "ronde stenen stellingmolen",
+    "functie": "korenmolen",
+    "bouwjaar": "1843",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/167.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 2
+   }
+  ],
+  "31902": [
+   {
+    "naam": "De Peilmolen",
+    "pzh_nummer": "166",
+    "pzh_rijksmonumentnummer": "31902",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 109709.5,
+    "y": 430138.2,
+    "lat": 51.857967,
+    "lon": 4.729759,
+    "type": "ronde stenen grondzeiler",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1818 / 1819",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/166.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 4
+   }
+  ],
+  "32152": [
+   {
+    "naam": "Molen Simonia",
+    "pzh_nummer": "197",
+    "pzh_rijksmonumentnummer": "32152",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 80812.3,
+    "y": 423637.1,
+    "lat": 51.796443,
+    "lon": 4.311736,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/197.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 3
+   }
+  ],
+  "32246": [
+   {
+    "naam": "Molen De Lelie",
+    "pzh_nummer": "201",
+    "pzh_rijksmonumentnummer": "32246",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 98974.9,
+    "y": 424108.8,
+    "lat": 51.802801,
+    "lon": 4.574925,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/201.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 22
+   }
+  ],
+  "32410": [
+   {
+    "naam": "Oukoopse Molen",
+    "pzh_nummer": "88",
+    "pzh_rijksmonumentnummer": "32410",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 113886.2,
+    "y": 449581.2,
+    "lat": 52.03304,
+    "lon": 4.788059,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/88.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 7
+   }
+  ],
+  "32519": [
+   {
+    "naam": "Molen de Kersenboom",
+    "pzh_nummer": "135",
+    "pzh_rijksmonumentnummer": "32519",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 100364.1,
+    "y": 429276.7,
+    "lat": 51.849385,
+    "lon": 4.594247,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/135.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 2
+   }
+  ],
+  "32860": [
+   {
+    "naam": "Molen De Zandweg",
+    "pzh_nummer": "132",
+    "pzh_rijksmonumentnummer": "32860",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 91674.1,
+    "y": 433169.6,
+    "lat": 51.883453,
+    "lon": 4.467426,
+    "type": "ronde stenen stellingmolen",
+    "functie": "Korenmolen",
+    "bouwjaar": "1723",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/132.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 5
+   }
+  ],
+  "32880": [
+   {
+    "naam": "Molen De Distelleerketel",
+    "pzh_nummer": "X5",
+    "pzh_rijksmonumentnummer": "32880",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 90414.5,
+    "y": 435596.4,
+    "lat": 51.905119,
+    "lon": 4.448677,
+    "type": "ronde stenen stellingmolen",
+    "functie": "korenmolen",
+    "bouwjaar": "1986",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/107A.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 1
+   }
+  ],
+  "32903": [
+   {
+    "naam": "De Prinsenmolen",
+    "pzh_nummer": "108",
+    "pzh_rijksmonumentnummer": "32903",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 94053.6,
+    "y": 440679.2,
+    "lat": 51.951211,
+    "lon": 4.500653,
+    "type": "achtkante grondzeiler",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1648",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/108.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 2
+   }
+  ],
+  "32904": [
+   {
+    "naam": "Molen De Vier Winden",
+    "pzh_nummer": "107",
+    "pzh_rijksmonumentnummer": "32904",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 95051.4,
+    "y": 440936.7,
+    "lat": 51.953633,
+    "lon": 4.515119,
+    "type": "ronde stenen stellingmolen",
+    "functie": "korenmolen",
+    "bouwjaar": "1776",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/107.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 11
+   }
+  ],
+  "32906": [
+   {
+    "naam": "De Nieuwlandse Molen (De molen van Knijff)",
+    "pzh_nummer": "102",
+    "pzh_rijksmonumentnummer": "32906",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 69913.2,
+    "y": 444748.2,
+    "lat": 51.984605,
+    "lon": 4.148554,
+    "type": "achtkante stellingmolen",
+    "functie": "watermolen met vijzel",
+    "bouwjaar": "1580",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/102.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 8
+   }
+  ],
+  "32920": [
+   {
+    "naam": "Molen De Ster",
+    "pzh_nummer": "114",
+    "pzh_rijksmonumentnummer": "32920",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 95440.2,
+    "y": 438481.1,
+    "lat": 51.931606,
+    "lon": 4.521201,
+    "type": "achtkante stellingmolen op vierkante stenen onderb",
+    "functie": "snuif- en specerijmolen",
+    "bouwjaar": "1969",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/114.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 8
+   }
+  ],
+  "32922": [
+   {
+    "naam": "Molen De Lelie",
+    "pzh_nummer": "113",
+    "pzh_rijksmonumentnummer": "32922",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 95474.4,
+    "y": 438569.1,
+    "lat": 51.9324,
+    "lon": 4.521682,
+    "type": "achtkante stellingmolen op houten onderbouw",
+    "functie": "Snuifmolen",
+    "bouwjaar": "1740/ in 1840 naar huidige plaats overgebracht",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/113.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 3
+   }
+  ],
+  "32928": [
+   {
+    "naam": "Molen De Speelman",
+    "pzh_nummer": "109A",
+    "pzh_rijksmonumentnummer": "32928",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 90136.6,
+    "y": 439320.3,
+    "lat": 51.938554,
+    "lon": 4.443938,
+    "type": "ronde stenen stellingmolen",
+    "functie": "korenmolen",
+    "bouwjaar": "1971",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/109A.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 2
+   }
+  ],
+  "32938": [
+   {
+    "naam": "Pendrechtse Molen",
+    "pzh_nummer": "133",
+    "pzh_rijksmonumentnummer": "32938",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 93442.1,
+    "y": 431273.1,
+    "lat": 51.866607,
+    "lon": 4.49344,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/133.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 7
+   }
+  ],
+  "33003": [
+   {
+    "naam": "Geestmolen",
+    "pzh_nummer": "13",
+    "pzh_rijksmonumentnummer": "33003",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 105297.1,
+    "y": 469092.3,
+    "lat": 52.207691,
+    "lon": 4.660051,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/13.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 4
+   }
+  ],
+  "33007": [
+   {
+    "naam": "Dekkermolen",
+    "pzh_nummer": "74",
+    "pzh_rijksmonumentnummer": "33007",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 98733.7,
+    "y": 464447.9,
+    "lat": 52.165321,
+    "lon": 4.564809,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/74.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 18
+   }
+  ],
+  "33266": [
+   {
+    "naam": "Molen De Noord",
+    "pzh_nummer": "118A",
+    "pzh_rijksmonumentnummer": "33266",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 86879.7,
+    "y": 437356.6,
+    "lat": 51.920516,
+    "lon": 4.396971,
+    "type": "ronde stenen stellingmolen",
+    "functie": "korenmolen",
+    "bouwjaar": "1803",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/118A.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 6
+   }
+  ],
+  "33267": [
+   {
+    "naam": "Molen De Nieuwe Palmboom",
+    "pzh_nummer": "X4",
+    "pzh_rijksmonumentnummer": "33267",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 87001.5,
+    "y": 437386.1,
+    "lat": 51.920797,
+    "lon": 4.398735,
+    "type": "ronde stenen stellingmolen",
+    "functie": "korenmolen",
+    "bouwjaar": "1992",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/117A.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 13
+   }
+  ],
+  "33268": [
+   {
+    "naam": "Molen De Vrijheid",
+    "pzh_nummer": "118",
+    "pzh_rijksmonumentnummer": "33268",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 86728.0,
+    "y": 437270.5,
+    "lat": 51.919724,
+    "lon": 4.394783,
+    "type": "ronde stenen stellingmolen",
+    "functie": "korenmolen",
+    "bouwjaar": "1785",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/118.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 8
+   }
+  ],
+  "33287": [
+   {
+    "naam": "Molen De Drie Korenbloemen",
+    "pzh_nummer": "119",
+    "pzh_rijksmonumentnummer": "33287",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 86576.5,
+    "y": 437039.6,
+    "lat": 51.91763,
+    "lon": 4.392627,
+    "type": "ronde stenen stellingmolen",
+    "functie": "korenmolen",
+    "bouwjaar": "1770",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/119.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 7
+   }
+  ],
+  "33289": [
+   {
+    "naam": "Molen De Walvisch",
+    "pzh_nummer": "120",
+    "pzh_rijksmonumentnummer": "33289",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 86747.8,
+    "y": 436812.9,
+    "lat": 51.915614,
+    "lon": 4.395161,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/120.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 8
+   }
+  ],
+  "33380": [
+   {
+    "naam": "De Korpershoekmolen",
+    "pzh_nummer": "105",
+    "pzh_rijksmonumentnummer": "33380",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 81003.8,
+    "y": 443291.4,
+    "lat": 51.973101,
+    "lon": 4.31029,
+    "type": "achtkante grondzeiler",
+    "functie": "korenmolen",
+    "bouwjaar": "1950",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/105.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 24
+   }
+  ],
+  "33387": [
+   {
+    "naam": "Groeneveldsche Molen",
+    "pzh_nummer": "101",
+    "pzh_rijksmonumentnummer": "33387",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 79214.4,
+    "y": 445460.4,
+    "lat": 51.992353,
+    "lon": 4.283773,
+    "type": "ronde stenen grondzeiler",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1719",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/101.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 23
+   }
+  ],
+  "34141": [
+   {
+    "naam": "Molen Nooitgedacht",
+    "pzh_nummer": "127",
+    "pzh_rijksmonumentnummer": "34141",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 82193.7,
+    "y": 429899.1,
+    "lat": 51.852903,
+    "lon": 4.330439,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/127.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 4
+   }
+  ],
+  "34922": [
+   {
+    "naam": "De Broekmolen",
+    "pzh_nummer": "165",
+    "pzh_rijksmonumentnummer": "34922",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 110666.0,
+    "y": 432844.6,
+    "lat": 51.882368,
+    "lon": 4.743296,
+    "type": "wipmolen",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1581",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/165.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 3
+   }
+  ],
+  "34923": [
+   {
+    "naam": "Kleine Molen",
+    "pzh_nummer": "164",
+    "pzh_rijksmonumentnummer": "34923",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 110302.3,
+    "y": 434364.1,
+    "lat": 51.895996,
+    "lon": 4.737815,
+    "type": "wipmolen",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "< 1751",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/164.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 1
+   }
+  ],
+  "34924": [
+   {
+    "naam": "Sluismolen",
+    "pzh_nummer": "160",
+    "pzh_rijksmonumentnummer": "34924",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 110128.4,
+    "y": 434211.5,
+    "lat": 51.89461,
+    "lon": 4.735309,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/160.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 4
+   }
+  ],
+  "34925": [
+   {
+    "naam": "De Oude Wetering Molen",
+    "pzh_nummer": "162",
+    "pzh_rijksmonumentnummer": "34925",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 110160.1,
+    "y": 433757.6,
+    "lat": 51.890533,
+    "lon": 4.735829,
+    "type": "wipmolen",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "< 1759",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/162.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 6
+   }
+  ],
+  "34926": [
+   {
+    "naam": "Sluismolen",
+    "pzh_nummer": "160",
+    "pzh_rijksmonumentnummer": "34924",
+    "waarde": "Hoge waarde",
+    "indeling": "gemeentelijke molen",
+    "straal_m": 400,
+    "x": 109883.9,
+    "y": 434220.0,
+    "lat": 51.894667,
+    "lon": 4.731756,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/160.pdf",
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/molenbiotooprapport_sluismolen_streefkerk.pdf"
+    ],
+    "koppeling": "ligging",
+    "afstand_m": 7
+   }
+  ],
+  "34937": [
+   {
+    "naam": "De Liefde (voorheen De Hoop)",
+    "pzh_nummer": "169",
+    "pzh_rijksmonumentnummer": "34937",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 111538.3,
+    "y": 435841.4,
+    "lat": 51.909372,
+    "lon": 4.755585,
+    "type": "achtkante stellingmolen",
+    "functie": "korenmolen",
+    "bouwjaar": "1893",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/169.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 3
+   }
+  ],
+  "37414": [
+   {
+    "naam": "Molen Aeolus",
+    "pzh_nummer": "117",
+    "pzh_rijksmonumentnummer": "37414",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 83329.1,
+    "y": 436851.7,
+    "lat": 51.915533,
+    "lon": 4.34547,
+    "type": "ronde stenen stellingmolen",
+    "functie": "korenmolen",
+    "bouwjaar": "1790",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/117.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 3
+   }
+  ],
+  "37864": [
+   {
+    "naam": "Bonrepasmolen",
+    "pzh_nummer": "106",
+    "pzh_rijksmonumentnummer": "37864",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 117816.8,
+    "y": 441396.4,
+    "lat": 51.959754,
+    "lon": 4.846223,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/106.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 26
+   }
+  ],
+  "37938": [
+   {
+    "naam": "Molen De Vlieger",
+    "pzh_nummer": "80",
+    "pzh_rijksmonumentnummer": "37938",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 85667.0,
+    "y": 455174.7,
+    "lat": 52.080499,
+    "lon": 4.375739,
+    "type": "achtkante grondzeiler",
+    "functie": "watermolen met scheprad (ingericht als museummolen)",
+    "bouwjaar": "1621, in 1989 herbouwd op een plek 1500 m naar het NO",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/80.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 8
+   }
+  ],
+  "38034": [
+   {
+    "naam": "Knipmolen",
+    "pzh_nummer": "69",
+    "pzh_rijksmonumentnummer": "38034",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 89646.6,
+    "y": 457872.6,
+    "lat": 52.105229,
+    "lon": 4.43327,
+    "type": "ronde stenen grondzeiler",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "voor 1800",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/69.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 8
+   }
+  ],
+  "38291": [
+   {
+    "naam": "Faljerilmolen",
+    "pzh_nummer": "6A",
+    "pzh_rijksmonumentnummer": "38291",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 98094.6,
+    "y": 470308.5,
+    "lat": 52.217925,
+    "lon": 4.554485,
+    "type": "wipmolen",
+    "functie": "watermolen",
+    "bouwjaar": "1935",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/6A.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 2
+   }
+  ],
+  "38307": [
+   {
+    "naam": "Zwanburgermolen",
+    "pzh_nummer": "18",
+    "pzh_rijksmonumentnummer": "38307",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 95221.5,
+    "y": 468174.5,
+    "lat": 52.198443,
+    "lon": 4.512823,
+    "type": "ronde stenen grondzeiler",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1805",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/18.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 5
+   }
+  ],
+  "38308": [
+   {
+    "naam": "Nieuwe Hofmolen",
+    "pzh_nummer": "23",
+    "pzh_rijksmonumentnummer": "38308",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 95510.8,
+    "y": 468341.0,
+    "lat": 52.199971,
+    "lon": 4.517025,
+    "type": "wipmolen",
+    "functie": "watermolen met vijzel",
+    "bouwjaar": "1981",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/23.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 1
+   }
+  ],
+  "38309": [
+   {
+    "naam": "Lakermolen",
+    "pzh_nummer": "14",
+    "pzh_rijksmonumentnummer": "38309",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 96594.9,
+    "y": 468677.4,
+    "lat": 52.20311,
+    "lon": 4.532822,
+    "type": "ronde stenen grondzeiler",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1818",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/14.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 11
+   }
+  ],
+  "38310": [
+   {
+    "naam": "Molen De Kok",
+    "pzh_nummer": "11",
+    "pzh_rijksmonumentnummer": "38310",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 97461.6,
+    "y": 469457.0,
+    "lat": 52.210207,
+    "lon": 4.545367,
+    "type": "ronde stenen grondzeiler",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1809",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/11.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 0
+   }
+  ],
+  "38311": [
+   {
+    "naam": "Broekdijkmolen",
+    "pzh_nummer": "24",
+    "pzh_rijksmonumentnummer": "38311",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 95258.8,
+    "y": 466746.4,
+    "lat": 52.185612,
+    "lon": 4.51362,
+    "type": "achtkante grondzeiler",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1976",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/24.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 4
+   }
+  ],
+  "38312": [
+   {
+    "naam": "Boterhuismolen",
+    "pzh_nummer": "25",
+    "pzh_rijksmonumentnummer": "38312",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 95977.8,
+    "y": 466802.1,
+    "lat": 52.18619,
+    "lon": 4.524123,
+    "type": "ronde stenen grondzeiler",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1744",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/25.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 2
+   }
+  ],
+  "38313": [
+   {
+    "naam": "Zweilandermolen",
+    "pzh_nummer": "19",
+    "pzh_rijksmonumentnummer": "38313",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 97438.8,
+    "y": 467766.8,
+    "lat": 52.195014,
+    "lon": 4.545321,
+    "type": "wipmolen",
+    "functie": "watermolen met vijzel",
+    "bouwjaar": "1632",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/19.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 0
+   }
+  ],
+  "38351": [
+   {
+    "naam": "Zuidwijkse molen",
+    "pzh_nummer": "50",
+    "pzh_rijksmonumentnummer": "38351",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 89466.6,
+    "y": 461828.7,
+    "lat": 52.14076,
+    "lon": 4.429881,
+    "type": "ronde stenen grondzeiler",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "voor  1811",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/50.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 5
+   }
+  ],
+  "38369": [
+   {
+    "naam": "Molen Windlust",
+    "pzh_nummer": "49",
+    "pzh_rijksmonumentnummer": "38369",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 87095.1,
+    "y": 462010.4,
+    "lat": 52.142107,
+    "lon": 4.395207,
+    "type": "ronde stenen stellingmolen",
+    "functie": "korenmolen",
+    "bouwjaar": "ca.1700",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/49.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 13
+   }
+  ],
+  "38408": [
+   {
+    "naam": "Molen Windlust",
+    "pzh_nummer": "89A",
+    "pzh_rijksmonumentnummer": "38408",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 78472.9,
+    "y": 448856.9,
+    "lat": 52.022775,
+    "lon": 4.27222,
+    "type": "ronde stenen stellingmolen",
+    "functie": "korenmolen",
+    "bouwjaar": "1869",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/89A.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 23
+   }
+  ],
+  "38858": [
+   {
+    "naam": "Molen Windlust",
+    "pzh_nummer": "198",
+    "pzh_rijksmonumentnummer": "38858",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 91814.2,
+    "y": 422608.1,
+    "lat": 51.788549,
+    "lon": 4.471392,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/198.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 3
+   }
+  ],
+  "38891": [
+   {
+    "naam": "Molen Rockanje",
+    "pzh_nummer": "123",
+    "pzh_rijksmonumentnummer": "38891",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 65041.9,
+    "y": 432893.2,
+    "lat": 51.877304,
+    "lon": 4.080759,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/123.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 4
+   }
+  ],
+  "38892": [
+   {
+    "naam": "korenmolen",
+    "pzh_nummer": "122",
+    "pzh_rijksmonumentnummer": "38892",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 67082.1,
+    "y": 435967.8,
+    "lat": 51.90526,
+    "lon": 4.109598,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/122.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 5
+   }
+  ],
+  "39003": [
+   {
+    "naam": "Westveense molen",
+    "pzh_nummer": "X1",
+    "pzh_rijksmonumentnummer": "39003",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 119313.8,
+    "y": 463648.5,
+    "lat": 52.159849,
+    "lon": 4.865679,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/53A.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 16
+   }
+  ],
+  "39536": [
+   {
+    "naam": "Vlietmolen",
+    "pzh_nummer": "42A",
+    "pzh_rijksmonumentnummer": "39536",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 100528.0,
+    "y": 464818.2,
+    "lat": 52.168828,
+    "lon": 4.590973,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/42A.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 3
+   }
+  ],
+  "39537": [
+   {
+    "naam": "Grosmolen",
+    "pzh_nummer": "42",
+    "pzh_rijksmonumentnummer": "39537",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 99563.2,
+    "y": 464215.0,
+    "lat": 52.163312,
+    "lon": 4.576969,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/42.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 1
+   }
+  ],
+  "39538": [
+   {
+    "naam": "Doesmolen",
+    "pzh_nummer": "41",
+    "pzh_rijksmonumentnummer": "39538",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 98834.8,
+    "y": 464030.2,
+    "lat": 52.161577,
+    "lon": 4.566355,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/41.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 2
+   }
+  ],
+  "39539": [
+   {
+    "naam": "Hoogmadesche molen",
+    "pzh_nummer": "33",
+    "pzh_rijksmonumentnummer": "39539",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 99886.7,
+    "y": 465316.0,
+    "lat": 52.173239,
+    "lon": 4.581518,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/33.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 7
+   }
+  ],
+  "40454": [
+   {
+    "naam": "Eendragtsmolen",
+    "pzh_nummer": "96",
+    "pzh_rijksmonumentnummer": "40454",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 97756.0,
+    "y": 446340.8,
+    "lat": 52.002487,
+    "lon": 4.553558,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/96.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 4
+   }
+  ],
+  "40456": [
+   {
+    "naam": "Molen nummer 4",
+    "pzh_nummer": "94",
+    "pzh_rijksmonumentnummer": "40456",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 98139.4,
+    "y": 448358.9,
+    "lat": 52.020664,
+    "lon": 4.558806,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/94.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 4
+   }
+  ],
+  "40457": [
+   {
+    "naam": "Molen nummer 1",
+    "pzh_nummer": "91",
+    "pzh_rijksmonumentnummer": "40457",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 98609.5,
+    "y": 449053.6,
+    "lat": 52.026956,
+    "lon": 4.565539,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/91.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 2
+   }
+  ],
+  "40458": [
+   {
+    "naam": "Molen nummer 2",
+    "pzh_nummer": "92",
+    "pzh_rijksmonumentnummer": "40458",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 98341.5,
+    "y": 449024.2,
+    "lat": 52.026664,
+    "lon": 4.56164,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/92.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 6
+   }
+  ],
+  "40459": [
+   {
+    "naam": "Molen nummer 3",
+    "pzh_nummer": "93",
+    "pzh_rijksmonumentnummer": "40459",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 98199.8,
+    "y": 449007.4,
+    "lat": 52.026498,
+    "lon": 4.559578,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/93.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 4
+   }
+  ],
+  "41024": [
+   {
+    "naam": "Molen De Hoop",
+    "pzh_nummer": "85",
+    "pzh_rijksmonumentnummer": "41024",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 93996.8,
+    "y": 452026.1,
+    "lat": 52.053182,
+    "lon": 4.497805,
+    "type": "ronde stenen stellingmolen",
+    "functie": "korenmolen",
+    "bouwjaar": "1897",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/85.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 22
+   }
+  ],
+  "41061": [
+   {
+    "naam": "Molen Zelden van Passe",
+    "pzh_nummer": "66",
+    "pzh_rijksmonumentnummer": "41061",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 92869.1,
+    "y": 459778.5,
+    "lat": 52.122728,
+    "lon": 4.479953,
+    "type": "achtkante grondzeiler",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1642",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/66.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 3
+   }
+  ],
+  "41062": [
+   {
+    "naam": "Grote molen",
+    "pzh_nummer": "54",
+    "pzh_rijksmonumentnummer": "41062",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 95890.8,
+    "y": 460884.1,
+    "lat": 52.132996,
+    "lon": 4.52388,
+    "type": "wipmolen",
+    "functie": "watermolen met vijzel (maalt in circuit)",
+    "bouwjaar": "1626",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/54.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 1
+   }
+  ],
+  "41063": [
+   {
+    "naam": "Barremolen",
+    "pzh_nummer": "55",
+    "pzh_rijksmonumentnummer": "41063",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 97107.8,
+    "y": 460640.0,
+    "lat": 52.130931,
+    "lon": 4.541696,
+    "type": "achtkante grondzeiler",
+    "functie": "watermolen met scheprad, circuitbemaling",
+    "bouwjaar": "1661",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/55.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 2
+   }
+  ],
+  "41064": [
+   {
+    "naam": "Meerburgermolen",
+    "pzh_nummer": "51",
+    "pzh_rijksmonumentnummer": "41064",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 97659.1,
+    "y": 463149.0,
+    "lat": 52.153537,
+    "lon": 4.549323,
+    "type": "achtkante grondzeiler",
+    "functie": "watermolen met scheprad",
+    "bouwjaar": "1684",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/51.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer",
+    "afstand_m": 2719
+   }
+  ],
+  "41071": [
+   {
+    "naam": "Molen Landzigt",
+    "pzh_nummer": "204",
+    "pzh_rijksmonumentnummer": "41071",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 83965.3,
+    "y": 418612.9,
+    "lat": 51.751699,
+    "lon": 4.358465,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/204.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 8
+   }
+  ],
+  "42001": [
+   {
+    "naam": "Molen De Eendracht",
+    "pzh_nummer": "211",
+    "pzh_rijksmonumentnummer": "42001",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 65571.8,
+    "y": 418656.7,
+    "lat": 51.749453,
+    "lon": 4.092135,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/211.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 2
+   }
+  ],
+  "42003": [
+   {
+    "naam": "Molen De Dankbaarheid",
+    "pzh_nummer": "215",
+    "pzh_rijksmonumentnummer": "42003",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 65371.1,
+    "y": 414620.7,
+    "lat": 51.713152,
+    "lon": 4.09027,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/215.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 6
+   }
+  ],
+  "332375": [
+   {
+    "naam": "Molen De Salamander",
+    "pzh_nummer": "76",
+    "pzh_rijksmonumentnummer": "32375",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 87462.0,
+    "y": 455426.4,
+    "lat": 52.082982,
+    "lon": 4.401871,
+    "type": "achtkante stellingmolen",
+    "functie": "houtzaagmolen",
+    "bouwjaar": "1792, herbouwd in 1989",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/76.pdf"
+    ],
+    "koppeling": "ligging",
+    "afstand_m": 14
+   }
+  ],
+  "364793": [
+   {
+    "naam": "Molen De Hoop",
+    "pzh_nummer": "121",
+    "pzh_rijksmonumentnummer": "364793",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 76690.5,
+    "y": 435705.2,
+    "lat": 51.904335,
+    "lon": 4.249257,
+    "type": "ronde stenen stellingmolen",
+    "functie": "korenmolen",
+    "bouwjaar": "1887",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/121.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 6
+   }
+  ],
+  "508071": [
+   {
+    "naam": "Windlust",
+    "pzh_nummer": "X3",
+    "pzh_rijksmonumentnummer": "30442",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 102863.4,
+    "y": 442575.1,
+    "lat": 51.969146,
+    "lon": 4.628504,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/96A.pdf"
+    ],
+    "koppeling": "ligging",
+    "afstand_m": 5
+   }
+  ],
+  "509519": [
+   {
+    "naam": "Zuidbroeksemolen (Amerikaanse windmotor)",
+    "pzh_nummer": "X7",
+    "pzh_rijksmonumentnummer": "509519",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 108916.4,
+    "y": 438118.5,
+    "lat": 51.929627,
+    "lon": 4.717179,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/110A.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 26
+   }
+  ],
+  "513195": [
+   {
+    "naam": "Babbersmolen",
+    "pzh_nummer": "120A",
+    "pzh_rijksmonumentnummer": "",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 85280.1,
+    "y": 437008.9,
+    "lat": 51.917194,
+    "lon": 4.373792,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/120A.pdf"
+    ],
+    "koppeling": "ligging",
+    "afstand_m": 8
+   }
+  ],
+  "518175": [
+   {
+    "naam": "Molen De Drie Lelies",
+    "pzh_nummer": "111",
+    "pzh_rijksmonumentnummer": "26593",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 78491.4,
+    "y": 440074.8,
+    "lat": 51.943854,
+    "lon": 4.27445,
+    "type": "ronde stenen grondzeiler",
+    "functie": "korenmolen",
+    "bouwjaar": "1767",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/111.pdf"
+    ],
+    "koppeling": "ligging",
+    "afstand_m": 5
+   }
+  ],
+  "527402": [
+   {
+    "naam": "Molen No. 6",
+    "pzh_nummer": "98A",
+    "pzh_rijksmonumentnummer": "527402",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 113553.0,
+    "y": 445075.2,
+    "lat": 51.992517,
+    "lon": 4.783749,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/98A.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 6
+   }
+  ],
+  "527526": [
+   {
+    "naam": "M6 De Wilde Veenen",
+    "pzh_nummer": "85A",
+    "pzh_rijksmonumentnummer": "",
+    "waarde": "Hoge waarde",
+    "indeling": "gemeentelijke molen",
+    "straal_m": 400,
+    "x": 98532.9,
+    "y": 451688.8,
+    "lat": 52.050632,
+    "lon": 4.563988,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/85A.pdf",
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/molenbiotooprapport_molen_nr_6_moerkapelle.pdf"
+    ],
+    "koppeling": "ligging",
+    "afstand_m": 12
+   }
+  ],
+  "527583": [
+   {
+    "naam": "Hoge Tiendwegmolen",
+    "pzh_nummer": "161",
+    "pzh_rijksmonumentnummer": "",
+    "waarde": "Hoge waarde",
+    "indeling": "gemeentelijke molen",
+    "straal_m": 400,
+    "x": 109928.0,
+    "y": 434141.2,
+    "lat": 51.893962,
+    "lon": 4.732407,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/161.pdf",
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/molenbiotooprapport_hoge_tiendwegmolen_streefkerk"
+    ],
+    "koppeling": "ligging",
+    "afstand_m": 17
+   }
+  ],
+  "527660": [
+   {
+    "naam": "Mallemolen",
+    "pzh_nummer": "97A",
+    "pzh_rijksmonumentnummer": "",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 107202.9,
+    "y": 447019.0,
+    "lat": 52.009476,
+    "lon": 4.691028,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/97A.pdf"
+    ],
+    "koppeling": "ligging",
+    "afstand_m": 4
+   }
+  ],
+  "527675": [
+   {
+    "naam": "Jonge Sophia",
+    "pzh_nummer": "178A",
+    "pzh_rijksmonumentnummer": "",
+    "waarde": "Hoge waarde",
+    "indeling": "gemeentelijke molen",
+    "straal_m": 400,
+    "x": 117486.4,
+    "y": 437945.6,
+    "lat": 51.928717,
+    "lon": 4.841793,
+    "type": "",
+    "functie": "",
+    "bouwjaar": "",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/178A.pdf",
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/molenbiotooprapport_de_jonge_sophia_groot-ammers.pdf"
+    ],
+    "koppeling": "ligging",
+    "afstand_m": 12
+   }
+  ],
+  "527689": [
+   {
+    "naam": "Keukenhofmolen",
+    "pzh_nummer": "3",
+    "pzh_rijksmonumentnummer": "527689",
+    "waarde": "Zeer hoge waarde",
+    "indeling": "provinciale molen",
+    "straal_m": 400,
+    "x": 97810.5,
+    "y": 476397.0,
+    "lat": 52.272613,
+    "lon": 4.549299,
+    "type": "achtkante stellingmolen",
+    "functie": "toeristische attractie",
+    "bouwjaar": "1957",
+    "rapporten": [
+     "https://zuid-holland.molenbiotoop.nl/biotooprapporten/3.pdf"
+    ],
+    "koppeling": "rijksmonumentnummer en ligging",
+    "afstand_m": 5
+   }
+  ]
+ },
+ "niet_gekoppeld": [
+  {
+   "naam": "Molen De Hoop Doet Leven",
+   "pzh_nummer": "21",
+   "pzh_rijksmonumentnummer": "33014",
+   "waarde": "Zeer hoge waarde",
+   "indeling": "provinciale molen",
+   "straal_m": 400,
+   "x": 92961.3,
+   "y": 469598.6,
+   "lat": 52.210992,
+   "lon": 4.479506,
+   "type": "ronde stenen grondzeiler",
+   "functie": "watermolen met scheprad",
+   "bouwjaar": "1783, in 1999 verplaatst vanuit Rijnsburg",
+   "rapporten": [
+    "https://zuid-holland.molenbiotoop.nl/biotooprapporten/21.pdf"
+   ],
+   "dichtstbijzijnde_molen": "30766",
+   "afstand_m": 1818
+  },
+  {
+   "naam": "Molen Het Vliegend Hert",
+   "pzh_nummer": "122A",
+   "pzh_rijksmonumentnummer": "",
+   "waarde": "Zeer hoge waarde",
+   "indeling": "provinciale molen",
+   "straal_m": 400,
+   "x": 71221.4,
+   "y": 436016.5,
+   "lat": 51.906336,
+   "lon": 4.169724,
+   "type": "",
+   "functie": "",
+   "bouwjaar": "",
+   "rapporten": [
+    "https://zuid-holland.molenbiotoop.nl/biotooprapporten/122A.pdf"
+   ],
+   "dichtstbijzijnde_molen": "38892",
+   "afstand_m": 4136
+  },
+  {
+   "naam": "Molen De Put",
+   "pzh_nummer": "38A",
+   "pzh_rijksmonumentnummer": "",
+   "waarde": "Hoge waarde",
+   "indeling": "provinciale molen",
+   "straal_m": 400,
+   "x": 93059.7,
+   "y": 464076.3,
+   "lat": 52.161374,
+   "lon": 4.481953,
+   "type": "standerdmolen",
+   "functie": "korenmolen",
+   "bouwjaar": "1987",
+   "rapporten": [
+    "https://zuid-holland.molenbiotoop.nl/biotooprapporten/38A.pdf",
+    "https://zuid-holland.molenbiotoop.nl/biotooprapporten/molenbiotooprapport_de_put_leiden.pdf"
+   ],
+   "dichtstbijzijnde_molen": "25655",
+   "afstand_m": 463
+  },
+  {
+   "naam": "Zemelmolen",
+   "pzh_nummer": "4",
+   "pzh_rijksmonumentnummer": "25906",
+   "waarde": "Zeer hoge waarde",
+   "indeling": "chs molen",
+   "straal_m": 400,
+   "x": 98191.0,
+   "y": 474133.5,
+   "lat": 52.252311,
+   "lon": 4.555254,
+   "type": "achtkante grondzeiler",
+   "functie": "watermolen met scheprad",
+   "bouwjaar": "onbekend, na brand herbouwd  in  2002",
+   "rapporten": [
+    "https://zuid-holland.molenbiotoop.nl/biotooprapporten/4.pdf"
+   ],
+   "dichtstbijzijnde_molen": "527689",
+   "afstand_m": 2290
+  }
+ ]
+}
