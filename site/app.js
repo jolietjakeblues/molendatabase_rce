@@ -19,8 +19,9 @@
   ];
   var KLEUR_REL = "#42145F", RELKLEUR = { "zelfde perceel": "#D52B1E", tegenaan: "#D52B1E", "aangrenzend perceel": "#E17000", "ander perceel": "#94A3B8", "de molen zelf": "#000000" };
   var LAATSTE_TPL = "Molenbiotoop: NW";
+  var FILTERS = ["q", "f-categorie", "f-zone", "f-pzh", "f-norm", "f-provincie", "f-gemeente", "f-type", "f-gezicht", "f-bio"];
 
-  var modus = "wind", normLayer, zoneLayer, erfLayer, data, rows, filtered = [], map, layer, markers = {}, gezLayer, sortKey = "nr", sortDir = 1, selected = null, vink = {};
+  var modus = "wind", normLayer, zoneLayer, pzhLayer, erfLayer, data, rows, filtered = [], map, layer, markers = {}, gezLayer, sortKey = "nr", sortDir = 1, selected = null, vink = {};
 
   function key(row, prefix) { for (var k in row) if (k.indexOf(prefix) === 0) return k; return null; }
   function val(row, prefix) { var k = key(row, prefix); return k ? row[k] : ""; }
@@ -41,6 +42,7 @@
     m._cat = m.categorie || "Molen";
     m._zone = m.zone ? m.zone.status : "";
     m._norm = m.norm ? m.norm.uitkomst : "";
+    m._pzh = m.pzh ? (m.pzh.length ? "Ja" : "Nee") : "";
     m._type = m._cat === "Molen" ? val(r, "TYPE WINDMOLEN") : r["Functie volgens RCE-thesaurus (oorspronkelijk)"];
     m._gez = r["Binnen beschermd stads-/dorpsgezicht (Ja/Nee)"];
     m._jaar = parseInt(r["Jaar bouw"], 10) || null;
@@ -82,11 +84,11 @@
   }
 
   function bind() {
-    ["q", "f-categorie", "f-zone", "f-norm", "f-provincie", "f-gemeente", "f-type", "f-gezicht", "f-bio"].forEach(function (id) {
+    FILTERS.forEach(function (id) {
       document.getElementById(id).addEventListener("input", apply);
     });
     document.getElementById("reset").addEventListener("click", function () {
-      ["q", "f-categorie", "f-zone", "f-norm", "f-provincie", "f-gemeente", "f-type", "f-gezicht", "f-bio"].forEach(function (id) { document.getElementById(id).value = ""; });
+      FILTERS.forEach(function (id) { document.getElementById(id).value = ""; });
       apply();
     });
     document.getElementById("toggle-gezichten").addEventListener("change", function (e) {
@@ -118,10 +120,10 @@
 
   function apply() {
     var q = document.getElementById("q").value.trim().toLowerCase(),
-      c = document.getElementById("f-categorie").value, zo = document.getElementById("f-zone").value, no = document.getElementById("f-norm").value, p = document.getElementById("f-provincie").value, g = document.getElementById("f-gemeente").value, t = document.getElementById("f-type").value,
+      c = document.getElementById("f-categorie").value, zo = document.getElementById("f-zone").value, pz = document.getElementById("f-pzh").value, no = document.getElementById("f-norm").value, p = document.getElementById("f-provincie").value, g = document.getElementById("f-gemeente").value, t = document.getElementById("f-type").value,
       z = document.getElementById("f-gezicht").value, b = document.getElementById("f-bio").value;
     filtered = rows.filter(function (m) {
-      return (!q || m._zoek.indexOf(q) >= 0) && (!c || m._cat === c) && (!zo || m._zone === zo) && (!no || m._norm === no) && (!p || m._prov === p) && (!g || m._gem === g) && (!t || m._type === t) &&
+      return (!q || m._zoek.indexOf(q) >= 0) && (!c || m._cat === c) && (!zo || m._zone === zo) && (!pz || m._pzh === pz) && (!no || m._norm === no) && (!p || m._prov === p) && (!g || m._gem === g) && (!t || m._type === t) &&
         (!z || m._gez === z) && (!b || m._o.klasse === b);
     });
     document.getElementById("telling").textContent = filtered.length + " van " + rows.length + " molens";
@@ -311,6 +313,28 @@
     return h + normToetsHtml(m) + '<p class="note">' + esc(z.vergelijking) + ".</p>";
   }
 
+  function pzhHtml(m) {
+    var p = m.pzh; if (!p) return "";
+    var h = "<strong>Provinciale molenbiotoop</strong>";
+    if (!p.length) return h + '<p class="zonenote"><span class="tag zone-Nee">Nee</span> geen molenbiotoop van de provincie Zuid-Holland bij deze molen</p>';
+    return h + '<ul class="zonelijst">' + p.map(function (q) {
+      var afw = q.pzh_rijksmonumentnummer && q.pzh_rijksmonumentnummer !== m.nr ? "de provincie noemt rijksmonument " + q.pzh_rijksmonumentnummer : (!q.pzh_rijksmonumentnummer ? "de provincie noemt geen rijksmonumentnummer" : "");
+      var ver = q.afstand_m > 30 ? "middelpunt ligt " + q.afstand_m + " m van de molen" : "";
+      var let_op = [afw, ver].filter(Boolean).join("; ");
+      return "<li>" + esc(q.naam) + ", straal " + q.straal_m + " m<br><span class=\"note\">" + esc(q.waarde) + " · " + esc(q.indeling) +
+        (q.rapporten || []).map(function (u) { return ' · <a href="' + esc(u) + '" target="_blank" rel="noopener">biotooprapport (pdf)</a>'; }).join("") +
+        (let_op ? "<br>Let op: " + esc(let_op) + " (gekoppeld op " + esc(q.koppeling) + ")" : "") + "</span></li>";
+    }).join("") + '</ul><p class="note">Bron: Atlas Cultuurhistorie van de provincie Zuid-Holland. Op de kaart: paarse streepjeslijn.</p>';
+  }
+
+  function pzhOpKaart(m) {
+    if (pzhLayer) { map.removeLayer(pzhLayer); pzhLayer = null; }
+    if (!m.pzh || !m.pzh.length) return;
+    pzhLayer = L.layerGroup(m.pzh.map(function (q) {
+      return L.circle([q.lat, q.lon], { radius: q.straal_m, color: "#A90061", weight: 2, dashArray: "2 6", fill: false, interactive: false });
+    })).addTo(map);
+  }
+
   function normToetsHtml(m) {
     var n = m.norm; if (!n) return "";
     var cls = { "Voldoet": "Goed", "Afhankelijk van wiekhoogte": "Matig", "Overschrijding": "Slecht", "Niet getoetst": "" }[n.uitkomst] || "";
@@ -386,6 +410,7 @@
       html += "<strong>Molenbiotoop</strong>" + (b.klasse ? rose(m) : '<p class="hint">Nog niet berekend.</p>');
       html += windHtml(m);
       html += zoneHtml(m);
+      html += pzhHtml(m);
       html += erfHtml(m);
     } else {
       html += '<p class="relnote"><span class="tag rel">Molengerelateerd</span> ' + esc(r["Functie volgens RCE-thesaurus (oorspronkelijk)"]) + ". Geen molen zelf, dus geen biotoop.</p>";
@@ -411,6 +436,7 @@
     document.getElementById("detail").innerHTML = html;
     erfOpKaart(m, pan);
     zoneOpKaart(m);
+    pzhOpKaart(m);
     if (markers[m.nr]) markers[m.nr].openTooltip();
   }
 
